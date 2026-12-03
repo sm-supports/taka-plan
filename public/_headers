@@ -1,11 +1,121 @@
 # Security headers for static responses (Pages Functions set their own in lib/server/http.ts#json)
-# Pages merges every matching rule, joining a repeated header with a comma, so the frame-ancestors
-# policy lives only in /* (it covers /admin too) and the admin rules add just noindex.
+#
+# Frames. Only https://smsupports.com (the studio's Projects page) may show Taka Plan in a frame,
+# and only its public pages. Closed by default: /* forbids every frame, and each public path below
+# takes that policy off ("! Content-Security-Policy") and sets the open one in its place. The public
+# paths are "/" and every locale's home and pages (publicFramePaths in lib/server/security-headers.ts;
+# test/security-headers.test.ts fails when a locale is missing here).
+#
+# Why not open /* and close /admin instead: Pages matches these rules against the address as it was
+# typed, but looks the file up after decoding it, so /%61dmin serves the admin page without the
+# /admin rules. With an allow-list, an address like that only ever gets the closed default.
+# Pages merges every matching rule in file order, joining a repeated header with a comma, so /* must
+# stay first, the admin rules add just noindex, and no rule sends X-Frame-Options.
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Content-Security-Policy: frame-ancestors 'none'
+
+/
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/bn
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/bn/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/en
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/en/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/hi
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/hi/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/ur
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/ur/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/ar
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/ar/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/es
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/es/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/fr
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/fr/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/pt
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/pt/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/id
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/id/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/zh
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/zh/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/ru
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/ru/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/sw
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
+
+/sw/*
+  ! Content-Security-Policy
+  Content-Security-Policy: frame-ancestors 'self' https://smsupports.com
 
 /admin
   X-Robots-Tag: noindex
