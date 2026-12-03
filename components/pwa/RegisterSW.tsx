@@ -7,20 +7,16 @@
  * URL, so every deploy registers a new worker and `public/sw.js` names a new cache (P16).
  */
 import { useEffect, useState } from "react";
+import { serviceWorkerContainer, serviceWorkerUrl } from "./serviceWorker";
 
 export interface RegisterSWProps {
   /** The deploy's build id; "dev" when unknown. */
   buildId?: string;
 }
 
-export function serviceWorkerUrl(buildId: string | undefined): string {
-  const id = (buildId ?? "").trim() || "dev";
-  return `/sw.js?v=${encodeURIComponent(id)}`;
-}
-
-function watchInstall(worker: ServiceWorker, onInstalled: () => void): void {
+function watchInstall(container: ServiceWorkerContainer, worker: ServiceWorker, onInstalled: () => void): void {
   worker.addEventListener("statechange", () => {
-    if (worker.state === "installed" && navigator.serviceWorker.controller) onInstalled();
+    if (worker.state === "installed" && container.controller) onInstalled();
   });
 }
 
@@ -29,20 +25,22 @@ export function RegisterSW({ buildId }: RegisterSWProps) {
 
   useEffect(() => {
     if (process.env.NODE_ENV !== "production") return;
-    if (typeof navigator === "undefined" || !("serviceWorker" in navigator)) return;
+    // Null when unsupported or refused (storage blocked, e.g. in another site's frame): no offline support then.
+    const container = serviceWorkerContainer(typeof navigator === "undefined" ? undefined : navigator);
+    if (!container) return;
 
     let disposed = false;
     const register = () => {
-      navigator.serviceWorker
+      container
         .register(serviceWorkerUrl(buildId), { scope: "/" })
         .then((registration) => {
           if (disposed) return;
           const markReady = () => setUpdateReady(true);
-          if (registration.waiting && navigator.serviceWorker.controller) markReady();
-          if (registration.installing) watchInstall(registration.installing, markReady);
+          if (registration.waiting && container.controller) markReady();
+          if (registration.installing) watchInstall(container, registration.installing, markReady);
           registration.addEventListener("updatefound", () => {
             const worker = registration.installing;
-            if (worker) watchInstall(worker, markReady);
+            if (worker) watchInstall(container, worker, markReady);
           });
         })
         .catch(() => {

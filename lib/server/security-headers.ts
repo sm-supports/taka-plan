@@ -1,7 +1,24 @@
 // Response headers every HTML / JSON response should carry (SEC-8). Pure: API responses get them from json() in lib/server/http.ts; static pages get the same values from public/_headers (kept in sync by test/security-headers.test.ts).
 
-/** No page of the site may be embedded in another site (clickjacking), the admin included. */
+/**
+ * The default: no other site may embed the response in a frame (clickjacking). Every API answer,
+ * the admin and any path that is not a public page carry this.
+ */
 export const FRAME_CSP = "frame-ancestors 'none'";
+
+/** The one site allowed to show Taka Plan's public pages in a frame: the studio's Projects page. */
+export const FRAME_ALLOWED_ORIGIN = "https://smsupports.com";
+
+/** Public pages only (public/_headers): Taka Plan itself and FRAME_ALLOWED_ORIGIN may frame them. */
+export const PUBLIC_FRAME_CSP = `frame-ancestors 'self' ${FRAME_ALLOWED_ORIGIN}`;
+
+/**
+ * The `_headers` paths that carry PUBLIC_FRAME_CSP: "/" and each locale's home and pages.
+ * An allow-list on purpose: /admin, /api and any page added later stay closed until listed here.
+ */
+export function publicFramePaths(locales: readonly string[]): string[] {
+  return ["/", ...locales.flatMap((l) => [`/${l}`, `/${l}/*`])];
+}
 
 export const SECURITY_HEADERS: Readonly<Record<string, string>> = {
   "X-Content-Type-Options": "nosniff",
