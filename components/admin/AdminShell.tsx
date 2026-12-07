@@ -10,6 +10,7 @@ import type { Dictionary } from "@/lib/i18n/types";
 import { useT } from "@/lib/i18n/useT";
 import { adminApi, clearPreviewSeen } from "./api";
 import { useAdminSession } from "./AdminGate";
+import { LogoMark } from "@/components/ui/LogoMark";
 
 export interface AdminProvidersProps {
   dict: Dictionary;
@@ -55,10 +56,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
         <div className="mx-auto flex max-w-3xl flex-col px-4">
           <div className="flex h-14 items-center justify-between gap-3">
             <Link href="/admin" className="tap inline-flex items-center gap-2 rounded-xl text-lg font-bold text-brand-700">
-              <svg className="h-7 w-7" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-                <rect x="2" y="2" width="24" height="24" rx="7" fill="currentColor" />
-                <path d="M9 10h10M14 10v9M11 19h6" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" />
-              </svg>
+              <LogoMark className="h-7 w-7 text-brand-600" />
               {t("admin.title")}
             </Link>
             <Button variant="ghost" onClick={signOut} loading={signingOut} className="-me-2">

@@ -11,6 +11,7 @@ import { useT } from "@/lib/i18n/useT";
 import { useHydrated, useTakaStore } from "@/lib/store/store";
 import { LocaleSwitch } from "./LocaleSwitch";
 import { OfflineBadge } from "./OfflineBadge";
+import { LogoMark } from "@/components/ui/LogoMark";
 
 const ONE_YEAR = 60 * 60 * 24 * 365;
 
@@ -50,10 +51,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-line bg-page/95 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-md items-center justify-between gap-2 px-4">
         <Link href={`/${locale}`} className="tap inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-xl text-lg font-bold text-brand-700">
-          <svg className="h-7 w-7 shrink-0" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-            <rect x="2" y="2" width="24" height="24" rx="7" fill="currentColor" />
-            <path d="M9 10h10M14 10v9M11 19h6" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" />
-          </svg>
+          <LogoMark className="h-7 w-7 shrink-0 text-brand-600" />
           {t("common.appName")}
         </Link>
         <div className="flex min-w-0 items-center gap-2">

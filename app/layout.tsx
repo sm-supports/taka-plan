@@ -8,6 +8,13 @@ export const metadata: Metadata = {
   description: "A free personal-finance planner in your country's currency and your language: a full savings plan from five questions in under three minutes, no account needed.",
   applicationName: "Money Plan",
   manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [
+      { url: "/icons/icon.svg", type: "image/svg+xml" },
+      { url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    apple: { url: "/icons/apple-touch-icon.png", sizes: "180x180" },
+  },
 };
 
 export const viewport: Viewport = {

@@ -15,6 +15,7 @@ import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { Skeleton } from "@/components/ui/Skeleton";
 import { GoogleG } from "./GoogleG";
+import { LogoMark } from "@/components/ui/LogoMark";
 
 const PUBLIC = new RegExp(`^/(${locales.join("|")})/(about|privacy)(/|$)`);
 
@@ -63,10 +64,7 @@ function SignInScreen() {
   return (
     <div className="flex flex-col gap-6 pt-4" data-testid="sign-in">
       <div className="flex flex-col items-center gap-3 text-center">
-        <svg className="h-14 w-14 text-brand-700" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-          <rect x="2" y="2" width="24" height="24" rx="7" fill="currentColor" />
-          <path d="M9 10h10M14 10v9M11 19h6" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" />
-        </svg>
+        <LogoMark className="h-14 w-14 text-brand-700" />
         <h1 className="text-2xl font-bold text-text">{t("account.signIn.title")}</h1>
         <p className="text-base text-text-muted">{t("common.tagline")}</p>
       </div>

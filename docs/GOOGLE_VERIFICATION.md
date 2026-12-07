@@ -4,17 +4,17 @@ Money Plan asks for `gmail.readonly`, a **restricted** scope. Published without 
 
 ## Before submitting (checklist)
 
-- [ ] **Domain ownership.** In [Google Search Console](https://search.google.com/search-console), add a **Domain** property for `moneyplan.tech`. Google gives a TXT record; add it in Cloudflare → moneyplan.tech → DNS → Add record (type TXT, name `@`), then click Verify. Use the same Google account that owns the Cloud project.
-- [ ] **Branding** (Google Auth Platform → Branding):
-  - App name `Money Plan`, a 120×120 logo (`public/icons/icon-192.png` scaled down works)
+- [x] **Domain ownership.** In [Google Search Console](https://search.google.com/search-console), add a **Domain** property for `moneyplan.tech`. Google gives a TXT record; add it in Cloudflare → moneyplan.tech → DNS → Add record (type TXT, name `@`), then click Verify. Use the same Google account that owns the Cloud project.
+- [x] **Branding** (Google Auth Platform → Branding):
+  - App name `Money Plan`, a 120×120 logo (`brand/money-plan-oauth-120.png`)
   - App home page `https://moneyplan.tech`
   - Privacy policy `https://moneyplan.tech/en/privacy`
   - Terms of service (optional) `https://moneyplan.tech/en/about`
   - Authorised domains: `moneyplan.tech` only (remove `taka-plan.pages.dev`)
-  - Developer contact email
-- [ ] **Data access** lists exactly `openid`, `.../auth/userinfo.email`, `.../auth/userinfo.profile`, `.../auth/gmail.readonly`, and nothing else.
-- [ ] **Client** has `https://moneyplan.tech` in Authorised JavaScript origins.
-- [ ] **Demo video** uploaded to YouTube as *Unlisted* (script below).
+  - Developer contact email (info@moneyplan.tech)
+- [x] **Data access** lists exactly `openid`, `.../auth/userinfo.email`, `.../auth/userinfo.profile`, `.../auth/gmail.readonly`, and nothing else.
+- [x] **Client** has `https://moneyplan.tech` in Authorised JavaScript origins.
+- [x] **Demo video** uploaded to YouTube as *Unlisted* (script below).
 
 The home page already says what the app does and links About and the privacy policy. The privacy policy already includes the Limited Use statement Google checks for.
 

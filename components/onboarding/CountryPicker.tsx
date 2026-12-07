@@ -11,6 +11,7 @@ import { onboardingEntry as EN } from "@/lib/i18n/dictionaries/en/onboarding";
 import { interpolate } from "@/lib/i18n/translate";
 import type { Dictionary } from "@/lib/i18n/types";
 import { REGION_ORDER, searchCountries, type CountryIndexEntry } from "@/lib/country/index-data";
+import { LogoMark } from "@/components/ui/LogoMark";
 
 export interface CountryPickerProps {
   list: readonly CountryIndexEntry[];
@@ -58,10 +59,7 @@ const HOME = {
 
 export function Logo({ className = "mx-auto h-14 w-14" }: { className?: string }) {
   return (
-    <svg className={`${className} text-brand-600`} viewBox="0 0 28 28" fill="none" aria-hidden="true">
-      <rect x="2" y="2" width="24" height="24" rx="7" fill="currentColor" />
-      <path d="M9 10h10M14 10v9M11 19h6" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" />
-    </svg>
+    <LogoMark className={`${className} text-brand-600`} />
   );
 }
 
