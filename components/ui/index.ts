@@ -1,4 +1,4 @@
-// Barrel for the Taka Plan UI kit.
+// Barrel for the Money Plan UI kit.
 export { Button } from "./Button";
 export type { ButtonProps, ButtonSize, ButtonVariant } from "./Button";
 export { Card } from "./Card";

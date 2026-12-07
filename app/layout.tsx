@@ -4,9 +4,9 @@ import { LOCALE_META, defaultLocale, locales } from "@/lib/i18n/config";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Taka Plan",
+  title: "Money Plan",
   description: "A free personal-finance planner in your country's currency and your language: a full savings plan from five questions in under three minutes, no account needed.",
-  applicationName: "Taka Plan",
+  applicationName: "Money Plan",
   manifest: "/manifest.webmanifest",
 };
 

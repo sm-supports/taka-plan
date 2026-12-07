@@ -48,7 +48,7 @@
 import type { Dictionary } from "../../types";
 
 export const common: Dictionary["common"] = {
-  appName: "Taka Plan",
+  appName: "Money Plan",
   tagline: "Combien il vous faut pour chaque objectif, et où placer l'argent chaque mois.",
   loading: "Chargement…",
   yes: "Oui",
@@ -161,7 +161,7 @@ export const common: Dictionary["common"] = {
   ratesVersion: "Taux v{version}, {asOf}",
   mayBeOutdated: "Peut-être dépassé",
   ourAssumption: "Notre hypothèse",
-  ourSource: "Taka Plan (notre hypothèse)",
+  ourSource: "Money Plan (notre hypothèse)",
   source: "Source",
   asOf: "Au {date}",
   range: "Fourchette {low}–{high}",
@@ -174,7 +174,7 @@ export const common: Dictionary["common"] = {
       "Estimations à but éducatif uniquement ; ni conseil financier, fiscal ou juridique. Les taux changent : vérifiez auprès de votre banque ou assureur avant d'agir. Les rendements passés ne préjugent pas des rendements futurs.",
     title: "Avant de commencer",
     body:
-      "Taka Plan donne des estimations à but éducatif uniquement. Ce n'est ni un conseil financier, ni fiscal, ni juridique, et l'application ne cite jamais de banque, de fonds ou d'assureur. Les taux et les règles fiscales changent plusieurs fois par an : vérifiez auprès de votre banque ou assureur avant d'agir sur un chiffre affiché ici. Les rendements passés ne préjugent pas des rendements futurs. Vos réponses sont enregistrées dans votre compte.",
+      "Money Plan donne des estimations à but éducatif uniquement. Ce n'est ni un conseil financier, ni fiscal, ni juridique, et l'application ne cite jamais de banque, de fonds ou d'assureur. Les taux et les règles fiscales changent plusieurs fois par an : vérifiez auprès de votre banque ou assureur avant d'agir sur un chiffre affiché ici. Les rendements passés ne préjugent pas des rendements futurs. Vos réponses sont enregistrées dans votre compte.",
     accept: "J'ai compris",
   },
 

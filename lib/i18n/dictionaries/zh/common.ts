@@ -47,7 +47,7 @@ import type { Dictionary } from "../../types";
 
 /** Shared strings: app chrome, buttons, status labels, instrument names, enum labels, disclaimer. */
 export const common: Dictionary["common"] = {
-  appName: "Taka Plan",
+  appName: "Money Plan",
   tagline: "每个目标需要多少钱，每个月该把钱放在哪里。",
   loading: "加载中…",
   yes: "是",
@@ -160,7 +160,7 @@ export const common: Dictionary["common"] = {
   ratesVersion: "费率 v{version}，{asOf}",
   mayBeOutdated: "可能已过时",
   ourAssumption: "我们的假设",
-  ourSource: "Taka Plan（我们的假设）",
+  ourSource: "Money Plan（我们的假设）",
   source: "来源",
   asOf: "截至 {date}",
   range: "范围 {low}–{high}",
@@ -173,7 +173,7 @@ export const common: Dictionary["common"] = {
       "仅为教育用途的估算，不构成理财、税务或法律建议。利率会变动，行动前请向您的银行或保险公司确认。过去的回报不代表未来的回报。",
     title: "开始之前",
     body:
-      "Taka Plan 提供的估算仅用于教育，不构成理财、税务或法律建议，也从不点名任何银行、基金或保险公司。利率和税务规定每年会变动好几次，所以在根据这里的任何数字行动前，请先向您的银行或保险公司确认。过去的回报不代表未来的回报。您的回答会保存到您的账号。",
+      "Money Plan 提供的估算仅用于教育，不构成理财、税务或法律建议，也从不点名任何银行、基金或保险公司。利率和税务规定每年会变动好几次，所以在根据这里的任何数字行动前，请先向您的银行或保险公司确认。过去的回报不代表未来的回报。您的回答会保存到您的账号。",
     accept: "我明白了",
   },
 

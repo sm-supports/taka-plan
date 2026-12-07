@@ -1,6 +1,6 @@
 /** Shared strings: app chrome, buttons, status labels, instrument names, enum labels, disclaimer. */
 export const common = {
-  appName: "Taka Plan",
+  appName: "Money Plan",
   tagline: "How much you need for each goal, and where to put it every month.",
   loading: "Loading…",
   yes: "Yes",
@@ -113,7 +113,7 @@ export const common = {
   ratesVersion: "Rates v{version}, {asOf}",
   mayBeOutdated: "May be outdated",
   ourAssumption: "Our assumption",
-  ourSource: "Taka Plan (our assumption)",
+  ourSource: "Money Plan (our assumption)",
   source: "Source",
   asOf: "As of {date}",
   range: "Range {low}–{high}",
@@ -126,7 +126,7 @@ export const common = {
       "Estimates for education only; not financial, tax or legal advice. Rates change — check with your bank or insurer before acting. Past returns don't predict future returns.",
     title: "Before you start",
     body:
-      "Taka Plan gives estimates for education only. It is not financial, tax or legal advice, and it never names a bank, fund or insurer. Rates and tax rules change several times a year, so check with your bank or insurer before acting on any number here. Past returns don't predict future returns. Your answers are saved to your account.",
+      "Money Plan gives estimates for education only. It is not financial, tax or legal advice, and it never names a bank, fund or insurer. Rates and tax rules change several times a year, so check with your bank or insurer before acting on any number here. Past returns don't predict future returns. Your answers are saved to your account.",
     accept: "I understand",
   },
 

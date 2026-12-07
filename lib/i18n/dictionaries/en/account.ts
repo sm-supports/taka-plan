@@ -1,19 +1,19 @@
 /** Account: Google sign-in, sync across devices, sign-out and deleting the account. */
 export const account = {
   signIn: {
-    title: "Sign in to Taka Plan",
+    title: "Sign in to Money Plan",
     body: "Sign in with your Google account. Your plan, balance, transactions and budget are saved to your account, so they're on every phone or computer you sign in on.",
     gmail: "Google will also ask to read your email (read-only), so bank alerts can update your balance. You can untick that box and still use everything else.",
     button: "Sign in with Google",
     working: "Signing in…",
     checking: "Checking your account…",
     privacy: "Privacy",
-    about: "About Taka Plan",
+    about: "About Money Plan",
     error: {
       denied: "Google sign-in was cancelled.",
       popup: "Your browser blocked Google's sign-in window. Allow pop-ups for this site and try again.",
       load: "Couldn't reach Google. Check your connection and try again.",
-      server: "Signed in with Google, but Taka Plan couldn't start your session. Try again in a minute.",
+      server: "Signed in with Google, but Money Plan couldn't start your session. Try again in a minute.",
       "not-configured": "Google sign-in isn't set up on this site yet.",
     },
   },

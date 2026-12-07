@@ -54,7 +54,7 @@ export const money = {
       denied: "Google sign-in was cancelled.",
       popup: "Your browser blocked Google's sign-in window. Allow pop-ups for this site and try again.",
       load: "Couldn't reach Google. Check your connection and try again.",
-      scope: "Taka Plan needs permission to read your email to find bank alerts. Sign in again and tick the box.",
+      scope: "Money Plan needs permission to read your email to find bank alerts. Sign in again and tick the box.",
       api: "Couldn't read Gmail just now. Try again in a minute.",
     },
     senders: {

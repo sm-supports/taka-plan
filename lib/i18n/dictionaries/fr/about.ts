@@ -2,7 +2,7 @@ import type { Dictionary } from "../../types";
 
 /** /{locale}/about: every number from the rates table is a {placeholder}; see ../en/about.ts. */
 export const about: Dictionary["about"] = {
-  title: "À propos de Taka Plan",
+  title: "À propos de Money Plan",
   lead: "Un calculateur gratuit qui vous indique combien chaque objectif demande et où placer l'argent chaque mois. Il explique et calcule ; c'est vous qui agissez, via votre propre banque, votre courtier ou votre assureur.",
   disclaimer: { heading: "Avertissement" },
   method: {
@@ -16,7 +16,7 @@ export const about: Dictionary["about"] = {
       "Chaque rendement est réduit deux fois : d'abord de l'impôt prélevé à la source, puis de l'inflation. La question n'est pas le taux affiché, mais ce que vous gardez et ce que cela pourra encore acheter. Un placement peut verser des intérêts et perdre quand même face à l'inflation : l'application l'indique alors en rouge.",
     exampleCaption: "Avec le tableau des taux actuel :",
     rounding: "Les résultats sont arrondis à un chiffre rond proche, car une projection sur vingt ans n'est jamais exacte à l'unité près. Des fourchettes (basse, attendue, haute) sont affichées quand le rendement futur est incertain.",
-    onDevice: "Tous les calculs se font sur votre téléphone. Vos réponses sont enregistrées dans votre compte Taka Plan et vous suivent sur chaque appareil où vous vous connectez. Les e-mails d'alerte de la banque sont lus sur votre téléphone ; seuls les montants et les dates sont enregistrés, jamais les e-mails.",
+    onDevice: "Tous les calculs se font sur votre téléphone. Vos réponses sont enregistrées dans votre compte Money Plan et vous suivent sur chaque appareil où vous vous connectez. Les e-mails d'alerte de la banque sont lus sur votre téléphone ; seuls les montants et les dates sont enregistrés, jamais les e-mails.",
   },
   sources: {
     heading: "Sources et hypothèses",

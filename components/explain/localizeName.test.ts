@@ -18,10 +18,15 @@ describe("localizeName", () => {
     expect(localizeName(caption, "en")).toBe(caption);
   });
 
-  it("shows our own docs as Taka Plan (our assumption)", () => {
+  it("shows the old app name as the new one, in Bangla too", () => {
+    expect(localizeName("Taka Plan (our assumption)", "en")).toBe("Money Plan (our assumption)");
+    expect(localizeName("Taka Plan (our assumption)", "bn")).toBe("মানি প্ল্যান (আমাদের অনুমান)");
+  });
+
+  it("shows our own docs as Money Plan (our assumption)", () => {
     expect(isOwnDocSource("docs/PRD.md#m1-emergency-fund")).toBe(true);
     expect(isOwnDocSource("https://www.bb.org.bd/")).toBe(false);
-    expect(sourceLabel("Plan to 100 PRD (our assumption)", "docs/PRD-retirement.md", "en", "Taka Plan (our assumption)")).toBe("Taka Plan (our assumption)");
+    expect(sourceLabel("Plan to 100 PRD (our assumption)", "docs/PRD-retirement.md", "en", "Money Plan (our assumption)")).toBe("Money Plan (our assumption)");
     expect(sourceLabel("World Bank WDI", "https://data.worldbank.org/", "bn", "x")).toBe("World Bank WDI");
   });
 });

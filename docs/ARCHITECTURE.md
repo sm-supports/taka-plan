@@ -1,6 +1,6 @@
-# Taka Plan — architecture (as built, MVP)
+# Money Plan — architecture (as built, MVP)
 
-Taka Plan is a free, mobile-first personal-finance planner for every country, in Bangla, English and ten more languages. It began as a Bangladesh-only MVP: the sections up to "Version 2" describe that base, and "Version 2" describes what made it worldwide. The product spec is [PRD.md](PRD.md); the contracts every module codes against are in [ARCHITECTURE-CONTRACTS.md](ARCHITECTURE-CONTRACTS.md); verified commands live in [TOOLING.md](TOOLING.md); Bangla conventions in [BANGLA-STYLE.md](BANGLA-STYLE.md).
+Money Plan is a free, mobile-first personal-finance planner for every country, in Bangla, English and ten more languages. It began as a Bangladesh-only MVP: the sections up to "Version 2" describe that base, and "Version 2" describes what made it worldwide. The product spec is [PRD.md](PRD.md); the contracts every module codes against are in [ARCHITECTURE-CONTRACTS.md](ARCHITECTURE-CONTRACTS.md); verified commands live in [TOOLING.md](TOOLING.md); Bangla conventions in [BANGLA-STYLE.md](BANGLA-STYLE.md).
 
 ## Shape
 

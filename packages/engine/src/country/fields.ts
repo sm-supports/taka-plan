@@ -179,9 +179,14 @@ export const PRODUCT_RATE_SLOTS: Readonly<Partial<Record<RateKey, Instrument>>> 
 };
 
 /** What the app shows as the source of a row we chose ourselves (a docs/ source). */
-export const OUR_ASSUMPTION_SOURCE = "Taka Plan (our assumption)";
+export const OUR_ASSUMPTION_SOURCE = "Money Plan (our assumption)";
 
-/** Source name to display: "Taka Plan (our assumption)" for our own docs/ sources (and empty names), else the name. */
+/** The app was called Taka Plan; source names saved under that name (in D1 and older data) show the new name. */
+export function renameOldBrand(text: string): string {
+  return text.replace(/\bTaka Plan\b/g, "Money Plan");
+}
+
+/** Source name to display: "Money Plan (our assumption)" for our own docs/ sources (and empty names), else the name. */
 export function displaySourceName(sourceName: string, sourceUrl: string): string {
-  return /^docs\//.test(sourceUrl) || sourceName.trim() === "" ? OUR_ASSUMPTION_SOURCE : sourceName;
+  return /^docs\//.test(sourceUrl) || sourceName.trim() === "" ? OUR_ASSUMPTION_SOURCE : renameOldBrand(sourceName);
 }

@@ -6,10 +6,10 @@
  */
 export const FRAME_CSP = "frame-ancestors 'none'";
 
-/** The one site allowed to show Taka Plan's public pages in a frame: the studio's Projects page. */
+/** The one site allowed to show Money Plan's public pages in a frame: the studio's Projects page. */
 export const FRAME_ALLOWED_ORIGIN = "https://smsupports.com";
 
-/** Public pages only (public/_headers): Taka Plan itself and FRAME_ALLOWED_ORIGIN may frame them. */
+/** Public pages only (public/_headers): Money Plan itself and FRAME_ALLOWED_ORIGIN may frame them. */
 export const PUBLIC_FRAME_CSP = `frame-ancestors 'self' ${FRAME_ALLOWED_ORIGIN}`;
 
 /**

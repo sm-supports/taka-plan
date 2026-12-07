@@ -2,7 +2,7 @@ import type { Dictionary } from "../../types";
 
 /** /{locale}/about. Every rates number is a {placeholder}; see ../en/about.ts. */
 export const about: Dictionary["about"] = {
-  title: "Kuhusu Taka Plan",
+  title: "Kuhusu Money Plan",
   lead: "Kikokotoo cha bure kinachokueleza kiasi kinachohitajika kwa kila lengo na mahali pa kuweka pesa kila mwezi. Kinafundisha na kukokotoa; wewe unachukua hatua kupitia benki yako, dalali wako au kampuni yako ya bima.",
   disclaimer: { heading: "Tahadhari" },
   method: {
@@ -16,7 +16,7 @@ export const about: Dictionary["about"] = {
       "Kila faida inaonyeshwa ikiwa imepunguzwa mara mbili: kwanza baada ya kodi ya zuio, kisha baada ya mfumuko wa bei. Swali si kiwango kilichotangazwa; ni kile unachobaki nacho, na kile kitakachoweza bado kununua. Bidhaa inaweza kulipa riba na bado ikashindwa na mfumuko wa bei, na programu inasema hivyo kwa rangi nyekundu inapotokea.",
     exampleCaption: "Kwa jedwali la viwango la leo:",
     rounding: "Matokeo yanazungushwa hadi namba ya karibu iliyo rahisi, kwa sababu makadirio ya miaka ishirini hayawezi kuwa sahihi hadi senti ya mwisho. Viwango (chini, kinachotarajiwa, juu) vinaonyeshwa pale ambapo faida ya baadaye haina uhakika.",
-    onDevice: "Hesabu zote zinafanyika kwenye simu yako. Majibu yako yanahifadhiwa kwenye akaunti yako ya Taka Plan ili yakufuate kwenye kifaa chochote unachoingia. Barua pepe za taarifa za benki husomwa kwenye simu yako; ni kiasi na tarehe tu vinavyohifadhiwa, kamwe si barua pepe zenyewe.",
+    onDevice: "Hesabu zote zinafanyika kwenye simu yako. Majibu yako yanahifadhiwa kwenye akaunti yako ya Money Plan ili yakufuate kwenye kifaa chochote unachoingia. Barua pepe za taarifa za benki husomwa kwenye simu yako; ni kiasi na tarehe tu vinavyohifadhiwa, kamwe si barua pepe zenyewe.",
   },
   sources: {
     heading: "Vyanzo na makisio",

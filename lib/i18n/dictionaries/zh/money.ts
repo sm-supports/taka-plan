@@ -56,7 +56,7 @@ export const money: Dictionary["money"] = {
       denied: "Google 登录已取消。",
       popup: "您的浏览器拦截了 Google 登录窗口。请允许本网站弹出窗口后重试。",
       load: "无法连接 Google。请检查网络后重试。",
-      scope: "Taka Plan 需要读取邮件的权限才能找到银行提醒。请重新登录并勾选该选项。",
+      scope: "Money Plan 需要读取邮件的权限才能找到银行提醒。请重新登录并勾选该选项。",
       api: "暂时无法读取 Gmail。请一分钟后重试。",
     },
     senders: {

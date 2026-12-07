@@ -1,6 +1,6 @@
-# Deploying Taka Plan (Cloudflare Pages + GitHub)
+# Deploying Money Plan (Cloudflare Pages + GitHub)
 
-Taka Plan is hosted on **Cloudflare Pages**, connected to the public GitHub repository `sm-supports/taka-plan` (moved from `realsajat/taka-plan` on 31 Oct 2026; the old address redirects). Pages builds every push itself: `main` goes to production, any other branch to a preview URL. There is no Cloudflare Worker, and GitHub Actions only runs checks (TOOLING.md), so GitHub stores no Cloudflare credentials.
+Money Plan is hosted on **Cloudflare Pages**, connected to the public GitHub repository `sm-supports/taka-plan` (moved from `realsajat/taka-plan` on 31 Oct 2026; the old address redirects). Pages builds every push itself: `main` goes to production, any other branch to a preview URL. There is no Cloudflare Worker, and GitHub Actions only runs checks (TOOLING.md), so GitHub stores no Cloudflare credentials.
 
 ## What runs where
 
@@ -18,7 +18,7 @@ Why static export plus Functions rather than the whole vinext server on Pages: t
 
 | Setting | Value |
 | --- | --- |
-| Project name | `taka-plan` (site at `https://taka-plan.pages.dev`) |
+| Project name | `taka-plan` (site at `https://moneyplan.tech`, custom domain; also `https://taka-plan.pages.dev`) |
 | Source | GitHub `sm-supports/taka-plan`, production branch `main` |
 | Build command | `npm run build` |
 | Build output directory | `dist/client` |
@@ -48,7 +48,7 @@ Pages installs dependencies with `npm ci` before the build command. Functions in
 
 - Push to `main` → production deploy. Push another branch or open a PR → preview deploy at `https://<branch>.taka-plan.pages.dev`.
 - Rates are edited live in `/admin` (no deploy needed). Changing the launch seed (`rates.seed.json`) needs a new migration for an existing database.
-- Check a deployment: `curl https://taka-plan.pages.dev/api/health` should report `"db":"ok"`, `"ratesSource":"d1"` and `"admin":"ok"`. `"db":"invalid-snapshot"` means D1 answered but the published rates failed validation; `reason` says why, e.g. `"rates table missing rows: insurance_term_premium_table, …"` when a rates migration has not been applied remotely (the site then serves the bundled seed); `PORT` is local-only, so for the live site use `BASE_URL=https://taka-plan.pages.dev npx playwright test e2e/static-pages.spec.ts` (admin test needs `E2E_ADMIN_PASSWORD`).
+- Check a deployment: `curl https://moneyplan.tech/api/health` should report `"db":"ok"`, `"ratesSource":"d1"` and `"admin":"ok"`. `"db":"invalid-snapshot"` means D1 answered but the published rates failed validation; `reason` says why, e.g. `"rates table missing rows: insurance_term_premium_table, …"` when a rates migration has not been applied remotely (the site then serves the bundled seed); `PORT` is local-only, so for the live site use `BASE_URL=https://moneyplan.tech npx playwright test e2e/static-pages.spec.ts` (admin test needs `E2E_ADMIN_PASSWORD`).
 
 ## API endpoints
 

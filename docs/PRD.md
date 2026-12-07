@@ -1,10 +1,10 @@
-# Taka Plan — Personal Finance App PRD (Bangladesh)
+# Money Plan — Personal Finance App PRD (Bangladesh)
 
 Oct 30, 2026 · @Sajat
 
 ## Overview
 
-Taka Plan (working name) is a free, mobile-first web app that tells a Bangladeshi earner, in under five minutes, how much money they need for each financial goal and where to put it each month. It follows the seven-step order of Zerodha Varsity's *Personal Finance for Beginners* series, rebuilt for Bangladeshi products, rates and tax rules.
+Money Plan (working name) is a free, mobile-first web app that tells a Bangladeshi earner, in under five minutes, how much money they need for each financial goal and where to put it each month. It follows the seven-step order of Zerodha Varsity's *Personal Finance for Beginners* series, rebuilt for Bangladeshi products, rates and tax rules.
 
 **Problem.** Most Bangladeshi personal-finance content is either Indian (wrong products, wrong taxes) or product marketing from banks and insurers. People default to Sanchayapatra, DPS and gold without knowing how much they need, in what order, or why. Nothing local answers "I earn ৳X, what do I do with it?" in one screen.
 
@@ -273,4 +273,4 @@ The MVP ships the plan screen with M1, M3, M4 and M5, because those need only lo
 - [ ] Which health-cover sum insured per person is realistic for Dhaka hospital costs? Needs hospital price data, not just insurer brochures.
 - [ ] Is any Bangladeshi mutual fund cheap and diversified enough to recommend as the default equity type, or should equity default to "diversified open-end fund" with a checklist?
 - [ ] Is the Universal Pension Scheme reliable enough to count toward M7, given policy changes since 2024?
-- [ ] Final product name ("Taka Plan" is a placeholder; check trademark and domain).
+- [ ] Final product name ("Money Plan" is a placeholder; check trademark and domain).

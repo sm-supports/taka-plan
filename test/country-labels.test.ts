@@ -14,7 +14,7 @@ describe("assumption labels and sources outside Bangladesh", () => {
     expect(assumptionLabel({ labelEn: "X", labelBn: "  " }, "bn")).toBe("X");
   });
 
-  it("names our own docs/ sources as Taka Plan's assumption", () => {
+  it("names our own docs/ sources as Money Plan's assumption", () => {
     expect(assumptionSource({ sourceName: "PRD-retirement.md", sourceUrl: "docs/PRD-retirement.md" })).toBe(OUR_ASSUMPTION_SOURCE);
     expect(assumptionSource({ sourceName: "RBI", sourceUrl: "https://www.rbi.org.in/" })).toBe("RBI");
   });

@@ -1,7 +1,7 @@
 import type { Dictionary } from "../../types";
 
 export const about: Dictionary["about"] = {
-  title: "Sobre o Taka Plan",
+  title: "Sobre o Money Plan",
   lead: "Uma calculadora gratuita que mostra quanto cada objetivo exige e onde colocar o dinheiro todo mês. Ela ensina e calcula; quem age é você, pelo seu banco, sua corretora ou sua seguradora.",
   disclaimer: { heading: "Aviso" },
   method: {
@@ -15,7 +15,7 @@ export const about: Dictionary["about"] = {
       "Todo rendimento aparece com dois descontos: primeiro após o imposto retido na fonte, depois após a inflação. A pergunta não é a taxa nominal, e sim o que você fica e o que isso ainda vai comprar. Um investimento pode pagar juros e mesmo assim perder para a inflação, e o app avisa em vermelho quando isso acontece.",
     exampleCaption: "Com a tabela de taxas de hoje:",
     rounding: "Os resultados são arredondados para um valor redondo próximo, porque uma projeção de vinte anos nunca é exata até o último centavo. Faixas (baixa, esperada, alta) aparecem quando o rendimento futuro é incerto.",
-    onDevice: "Todos os cálculos rodam no seu celular. Suas respostas ficam salvas na sua conta do Taka Plan, então acompanham você em qualquer aparelho em que você entrar. Os e-mails de alerta do banco são lidos no seu celular; só os valores e as datas são salvos, nunca os e-mails.",
+    onDevice: "Todos os cálculos rodam no seu celular. Suas respostas ficam salvas na sua conta do Money Plan, então acompanham você em qualquer aparelho em que você entrar. Os e-mails de alerta do banco são lidos no seu celular; só os valores e as datas são salvos, nunca os e-mails.",
   },
   sources: {
     heading: "Fontes e premissas",

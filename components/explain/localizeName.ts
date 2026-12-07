@@ -2,9 +2,9 @@
  * Display-time clean-up of names that come from data, not the dictionary: rates-table source names,
  * institution names and captions. In Bangla the Bangladesh institutions get their Bangla names,
  * "(our assumption)" / "(complaints)" are translated and Latin digits become Bangla digits; sources
- * that point into our own docs/ read "Taka Plan (our assumption)" in every language.
+ * that point into our own docs/ read "Money Plan (our assumption)" in every language.
  */
-import { toBanglaDigits } from "@taka/engine";
+import { renameOldBrand, toBanglaDigits } from "@taka/engine";
 
 /** Bangla names of the Bangladesh institutions the country data names in English (longest first when matching). */
 const BN_NAMES: Record<string, string> = {
@@ -18,7 +18,7 @@ const BN_NAMES: Record<string, string> = {
   "Bangladesh Bank auctions": "বাংলাদেশ ব্যাংকের নিলাম",
   "Bangladesh Bank": "বাংলাদেশ ব্যাংক",
   "National Savings Directorate": "জাতীয় সঞ্চয় অধিদপ্তর",
-  "Taka Plan": "টাকা প্ল্যান",
+  "Money Plan": "মানি প্ল্যান",
   "life table": "জীবন সারণি",
   "projection": "প্রক্ষেপণ",
 };
@@ -63,7 +63,9 @@ export function isOwnDocSource(url: string | null | undefined): boolean {
 
 /** A data-supplied name or caption, made fit for the page language. */
 export function localizeName(text: string, locale: string): string {
-  if (locale !== "bn" || !text) return text;
+  if (!text) return text;
+  text = renameOldBrand(text);
+  if (locale !== "bn") return text;
   let out = text.replace(NAME_PATTERN, (m) => BN_NAMES[m] ?? m);
   out = out.replace(/\(([^)]+)\)/g, (whole, inner: string) => {
     const q = BN_QUALIFIERS[inner.trim()];
@@ -74,7 +76,7 @@ export function localizeName(text: string, locale: string): string {
 }
 
 /**
- * The source name shown under a rates-table row: our own docs read "Taka Plan (our assumption)"
+ * The source name shown under a rates-table row: our own docs read "Money Plan (our assumption)"
  * (never a PRD file name), anything else is localised for the page language.
  */
 export function sourceLabel(sourceName: string, sourceUrl: string, locale: string, ours: string): string {

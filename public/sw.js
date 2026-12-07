@@ -1,4 +1,4 @@
-/* Taka Plan service worker. Hand-written (no workbox) so the whole file stays readable.
+/* Money Plan service worker. Hand-written (no workbox) so the whole file stays readable.
  *
  * Strategy
  *   install   precache the app shell, every locale's /plan, the manifest, rates and the country index

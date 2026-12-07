@@ -12,7 +12,7 @@ import { GET as session } from "./session/route";
 
 const env = testEnv as unknown as { ADMIN_PASSWORD?: string; SESSION_SECRET?: string };
 const REAL_PASSWORD = env.ADMIN_PASSWORD;
-const LIVE = "https://taka-plan.pages.dev";
+const LIVE = "https://moneyplan.tech";
 const LOCAL = "http://localhost:3001";
 const CSRF = { "content-type": "application/json", "x-requested-with": "taka-admin" };
 const SECRET = "s".repeat(40);

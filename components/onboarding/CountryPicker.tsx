@@ -101,7 +101,7 @@ export function CountryPicker({ list, suggested, current, bilingual, busy, onPic
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col px-4 py-8">
       <div className="text-center">
         <Logo />
-        <p className="mt-3 text-2xl font-bold text-brand-700">Taka Plan</p>
+        <p className="mt-3 text-2xl font-bold text-brand-700">Money Plan</p>
         <h1 className="mt-4 text-xl font-semibold text-text">
           {bilingual ? (
             <>

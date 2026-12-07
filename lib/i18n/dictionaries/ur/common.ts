@@ -30,13 +30,13 @@
  *   deposit insurance → ڈپازٹ بیمہ ؛ central bank → مرکزی بینک
  *   mature (deposit) → میچور ہونا ؛ refinance → ری فنانس ؛ pot (two-pot rule) → حصہ ؛ withdrawal → نکاسی
  *   dependents → زیرِ کفالت افراد
- *   Proper names kept as-is or transliterated: Taka Plan, FDR, DPS, BO account (BO اکاؤنٹ),
+ *   Proper names kept as-is or transliterated: Money Plan, FDR, DPS, BO account (BO اکاؤنٹ),
  *   CIB, Sanchayapatra → سنچیاپترا, Bangladesh Bank → بنگلہ دیش بینک, taka → ٹکا (৳)
  */
 import type { Dictionary } from "../../types";
 
 export const common: Dictionary["common"] = {
-  appName: "Taka Plan",
+  appName: "Money Plan",
   tagline: "ہر مقصد کے لیے کتنی رقم چاہیے، اور ہر مہینے اسے کہاں رکھیں۔",
   loading: "لوڈ ہو رہا ہے…",
   yes: "ہاں",
@@ -149,7 +149,7 @@ export const common: Dictionary["common"] = {
   ratesVersion: "شرحیں v{version}، {asOf}",
   mayBeOutdated: "پرانی ہو سکتی ہیں",
   ourAssumption: "ہمارا اندازہ",
-  ourSource: "Taka Plan (ہمارا اندازہ)",
+  ourSource: "Money Plan (ہمارا اندازہ)",
   source: "ماخذ",
   asOf: "بتاریخ {date}",
   range: "حد {low}–{high}",
@@ -162,7 +162,7 @@ export const common: Dictionary["common"] = {
       "صرف تعلیمی اندازے؛ یہ مالی، ٹیکس یا قانونی مشورہ نہیں۔ شرحیں بدلتی رہتی ہیں — کوئی قدم اٹھانے سے پہلے اپنے بینک یا بیمہ کمپنی سے تصدیق کریں۔ ماضی کا منافع مستقبل کے منافع کی ضمانت نہیں۔",
     title: "شروع کرنے سے پہلے",
     body:
-      "Taka Plan صرف تعلیمی مقصد کے لیے اندازے دیتا ہے۔ یہ مالی، ٹیکس یا قانونی مشورہ نہیں، اور یہ کبھی کسی بینک، فنڈ یا بیمہ کمپنی کا نام نہیں لیتا۔ شرحیں اور ٹیکس کے قواعد سال میں کئی بار بدلتے ہیں، اس لیے یہاں دی گئی کسی بھی رقم پر عمل کرنے سے پہلے اپنے بینک یا بیمہ کمپنی سے تصدیق کریں۔ ماضی کا منافع مستقبل کے منافع کی ضمانت نہیں۔ آپ کے جوابات آپ کے اکاؤنٹ میں محفوظ ہوتے ہیں۔",
+      "Money Plan صرف تعلیمی مقصد کے لیے اندازے دیتا ہے۔ یہ مالی، ٹیکس یا قانونی مشورہ نہیں، اور یہ کبھی کسی بینک، فنڈ یا بیمہ کمپنی کا نام نہیں لیتا۔ شرحیں اور ٹیکس کے قواعد سال میں کئی بار بدلتے ہیں، اس لیے یہاں دی گئی کسی بھی رقم پر عمل کرنے سے پہلے اپنے بینک یا بیمہ کمپنی سے تصدیق کریں۔ ماضی کا منافع مستقبل کے منافع کی ضمانت نہیں۔ آپ کے جوابات آپ کے اکاؤنٹ میں محفوظ ہوتے ہیں۔",
     accept: "میں نے سمجھ لیا",
   },
 

@@ -196,7 +196,7 @@ The MVP ships the retirement calculator with its 80-versus-100 card and chart, p
 
 1. **MVP:** onboarding fork, F1 calculator with the 80-versus-100 card and chart, F4 withdrawal plan, rates admin, Bangla and English.
 2. **v1.1:** F2 income sources (PF, gratuity, Universal Pension Scheme, rent), F3 long-horizon bucket, phone sign-in, birthday check-in.
-3. **v2:** couple mode (two ages, two incomes, the survivor's needs), health-cost reserve for ages 75+, merge into the wider Taka Plan app.
+3. **v2:** couple mode (two ages, two incomes, the survivor's needs), health-cost reserve for ages 75+, merge into the wider Money Plan app.
 
 **Success metrics (first 90 days):**
 
@@ -213,4 +213,4 @@ The MVP ships the retirement calculator with its 80-versus-100 card and chart, p
 - [ ] Does a retirement calculator that mentions government schemes need any regulator approval? Get a lawyer's view.
 - [ ] Should the default plan-to age be 100 for everyone, or adjusted (e.g. 95) with 100 one tap away, given lower local life expectancy?
 - [ ] Is a separate health-cost reserve for very old age needed in v1, given high out-of-pocket health spending?
-- [ ] Ship separately or inside Taka Plan? Final name ("Plan to 100" is a placeholder).
+- [ ] Ship separately or inside Money Plan? Final name ("Plan to 100" is a placeholder).

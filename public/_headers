@@ -1,6 +1,6 @@
 # Security headers for static responses (Pages Functions set their own in lib/server/http.ts#json)
 #
-# Frames. Only https://smsupports.com (the studio's Projects page) may show Taka Plan in a frame,
+# Frames. Only https://smsupports.com (the studio's Projects page) may show Money Plan in a frame,
 # and only its public pages. Closed by default: /* forbids every frame, and each public path below
 # takes that policy off ("! Content-Security-Policy") and sets the open one in its place. The public
 # paths are "/" and every locale's home and pages (publicFramePaths in lib/server/security-headers.ts;

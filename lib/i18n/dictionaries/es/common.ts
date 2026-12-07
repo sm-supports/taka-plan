@@ -48,7 +48,7 @@
 import type { Dictionary } from "../../types";
 
 export const common: Dictionary["common"] = {
-  appName: "Taka Plan",
+  appName: "Money Plan",
   tagline: "Cuánto necesitas para cada meta y dónde ponerlo cada mes.",
   loading: "Cargando…",
   yes: "Sí",
@@ -161,7 +161,7 @@ export const common: Dictionary["common"] = {
   ratesVersion: "Tasas v{version}, {asOf}",
   mayBeOutdated: "Puede estar desactualizado",
   ourAssumption: "Nuestro supuesto",
-  ourSource: "Taka Plan (nuestro supuesto)",
+  ourSource: "Money Plan (nuestro supuesto)",
   source: "Fuente",
   asOf: "Al {date}",
   range: "Rango {low}–{high}",
@@ -174,7 +174,7 @@ export const common: Dictionary["common"] = {
       "Estimaciones solo con fines educativos; no es asesoría financiera, fiscal ni legal. Las tasas cambian: consulta con tu banco o aseguradora antes de actuar. Las rentabilidades pasadas no predicen las futuras.",
     title: "Antes de empezar",
     body:
-      "Taka Plan ofrece estimaciones solo con fines educativos. No es asesoría financiera, fiscal ni legal, y nunca recomienda un banco, fondo o aseguradora. Las tasas y las normas fiscales cambian varias veces al año, así que consulta con tu banco o aseguradora antes de actuar según cualquier cifra de aquí. Las rentabilidades pasadas no predicen las futuras. Tus respuestas se guardan en tu cuenta.",
+      "Money Plan ofrece estimaciones solo con fines educativos. No es asesoría financiera, fiscal ni legal, y nunca recomienda un banco, fondo o aseguradora. Las tasas y las normas fiscales cambian varias veces al año, así que consulta con tu banco o aseguradora antes de actuar según cualquier cifra de aquí. Las rentabilidades pasadas no predicen las futuras. Tus respuestas se guardan en tu cuenta.",
     accept: "Entendido",
   },
 

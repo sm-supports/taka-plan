@@ -2,7 +2,7 @@
 
 <img src="public/icons/icon.svg" alt="" width="88" height="88">
 
-# Taka Plan
+# Money Plan
 
 **How much you need for each goal, and where to put it every month.**
 
@@ -11,11 +11,11 @@
 A free personal-finance planner for everyone, in any country.<br>
 Made in Bangla and English, now in 12 languages.
 
-### [Open Taka Plan →](https://taka-plan.pages.dev)
+### [Open Money Plan →](https://moneyplan.tech)
 
 No sign-up. No ads. Nothing to install.
 
-[![Free to use](https://img.shields.io/badge/free-for_everyone-0b7f6d?style=flat-square)](https://taka-plan.pages.dev)
+[![Free to use](https://img.shields.io/badge/free-for_everyone-0b7f6d?style=flat-square)](https://moneyplan.tech)
 [![197 countries](https://img.shields.io/badge/countries-197-0b7f6d?style=flat-square)](#made-for-everywhere)
 [![12 languages](https://img.shields.io/badge/languages-12-0b7f6d?style=flat-square)](#made-for-everywhere)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-0b7f6d?style=flat-square)](LICENSE)
@@ -47,13 +47,13 @@ Your plan follows a fixed order, because a retirement fund doesn't help if one h
 
 | | Step | The question it answers |
 | --- | --- | --- |
-| 🛡️ Protect | [Emergency fund](https://taka-plan.pages.dev/en/m1) | How much should I keep within reach if my income stops? |
-| 🛡️ Protect | [Insurance & health](https://taka-plan.pages.dev/en/m2) | How much cover does my family need, and how do I check an insurer? |
-| 🛡️ Protect | [Debt health check](https://taka-plan.pages.dev/en/m3) | Which loan or card do I pay off first? |
-| 💰 Save | [Save-first budget](https://taka-plan.pages.dev/en/m4) | How do I save on payday and live on the rest? |
-| 🌱 Grow | [Goal planner](https://taka-plan.pages.dev/en/m5) | What does a real goal, with an amount and a date, cost me each month? |
-| 🌱 Grow | [Asset mix](https://taka-plan.pages.dev/en/m6) | How should I split long-term money between fixed income, equity and gold? |
-| 🌱 Grow | [Retirement & family](https://taka-plan.pages.dev/en/m7) | How much do I need to live on my own money, on my own terms, to 100? |
+| 🛡️ Protect | [Emergency fund](https://moneyplan.tech/en/m1) | How much should I keep within reach if my income stops? |
+| 🛡️ Protect | [Insurance & health](https://moneyplan.tech/en/m2) | How much cover does my family need, and how do I check an insurer? |
+| 🛡️ Protect | [Debt health check](https://moneyplan.tech/en/m3) | Which loan or card do I pay off first? |
+| 💰 Save | [Save-first budget](https://moneyplan.tech/en/m4) | How do I save on payday and live on the rest? |
+| 🌱 Grow | [Goal planner](https://moneyplan.tech/en/m5) | What does a real goal, with an amount and a date, cost me each month? |
+| 🌱 Grow | [Asset mix](https://moneyplan.tech/en/m6) | How should I split long-term money between fixed income, equity and gold? |
+| 🌱 Grow | [Retirement & family](https://moneyplan.tech/en/m7) | How much do I need to live on my own money, on my own terms, to 100? |
 
 ## Everyday money
 
@@ -61,8 +61,8 @@ Two tools for day-to-day money sit next to the plan.
 
 | Tool | What it does |
 | --- | --- |
-| 💳 [Your money](https://taka-plan.pages.dev/en/money) | Uses the Gmail you signed in with, where your bank sends alerts. Credits are added and debits are taken off your balance automatically, with a transaction log. The emails are read on your phone, read-only, and never reach our server. You can also add transactions yourself. |
-| 📅 [Daily spending](https://taka-plan.pages.dev/en/budget) | Set a month's budget and get a daily limit. Money you don't spend carries over to tomorrow; overspending comes out of the days ahead. Bank debits count automatically unless you switch them off. |
+| 💳 [Your money](https://moneyplan.tech/en/money) | Uses the Gmail you signed in with, where your bank sends alerts. Credits are added and debits are taken off your balance automatically, with a transaction log. The emails are read on your phone, read-only, and never reach our server. You can also add transactions yourself. |
+| 📅 [Daily spending](https://moneyplan.tech/en/budget) | Set a month's budget and get a daily limit. Money you don't spend carries over to tomorrow; overspending comes out of the days ahead. Bank debits count automatically unless you switch them off. |
 
 ## What makes it different
 
@@ -87,7 +87,7 @@ Each of the **197 countries** has its own profile: currency and number format, i
 
 The name comes from *taka*, the currency of Bangladesh, where the project began. Bangla is still its first language:
 
-> **টাকা প্ল্যান** একটি ফ্রি অ্যাপ, যা আপনার টাকার পরিকল্পনা করতে সাহায্য করে। আপনার দেশ আর ভাষা বেছে নিন, পাঁচটি ছোট প্রশ্নের উত্তর দিন, তারপরই পেয়ে যাবেন আপনার মাসিক সঞ্চয়ের প্ল্যান। কোনো অ্যাকাউন্ট লাগবে না। আপনার উত্তর আপনার ফোনেই থাকে। [এখনই শুরু করুন →](https://taka-plan.pages.dev)
+> **মানি প্ল্যান** একটি ফ্রি অ্যাপ, যা আপনার টাকার পরিকল্পনা করতে সাহায্য করে। আপনার দেশ আর ভাষা বেছে নিন, পাঁচটি ছোট প্রশ্নের উত্তর দিন, তারপরই পেয়ে যাবেন আপনার মাসিক সঞ্চয়ের প্ল্যান। Google দিয়ে সাইন ইন করুন, আপনার উত্তর আপনার অ্যাকাউন্টে সেভ থাকবে। [এখনই শুরু করুন →](https://moneyplan.tech)
 
 ## How far to trust the numbers
 
@@ -164,4 +164,4 @@ npm run dev                        # http://localhost:3001, fast UI work without
 
 The code is released under the [MIT licence](LICENSE).
 
-Taka Plan gives estimates for education only. It is not financial, tax or legal advice. Past returns don't predict future returns.
+Money Plan gives estimates for education only. It is not financial, tax or legal advice. Past returns don't predict future returns.

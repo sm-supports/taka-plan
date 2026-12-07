@@ -2,7 +2,7 @@
 /**
  * Google sign-in for Gmail, entirely in the browser (Google Identity Services token model).
  * The access token lives in memory only: it is never written to localStorage and never sent to
- * Taka Plan's server. It lasts about an hour; after that a silent request (no consent screen) gets a
+ * Money Plan's server. It lasts about an hour; after that a silent request (no consent screen) gets a
  * new one, and if the browser blocks that popup the UI asks for a tap.
  */
 

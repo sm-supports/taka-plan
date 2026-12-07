@@ -3,19 +3,19 @@ import type { Dictionary } from "../../types";
 /** Account: Google sign-in, sync across devices, sign-out and deleting the account. */
 export const account: Dictionary["account"] = {
   signIn: {
-    title: "Taka Plan में साइन इन करें",
+    title: "Money Plan में साइन इन करें",
     body: "अपने Google खाते से साइन इन करें। आपका प्लान, बैलेंस, लेन-देन और बजट आपके खाते में सेव होते हैं, इसलिए वे हर उस फ़ोन या कंप्यूटर पर मिलते हैं जहाँ आप साइन इन करते हैं।",
     gmail: "Google आपका ईमेल पढ़ने (सिर्फ़ पढ़ने) की अनुमति भी माँगेगा, ताकि बैंक अलर्ट से आपका बैलेंस अपडेट हो सके। आप उस बॉक्स का टिक हटा सकते हैं और बाकी सब फिर भी इस्तेमाल कर सकते हैं।",
     button: "Google से साइन इन करें",
     working: "साइन इन हो रहा है…",
     checking: "आपका खाता जाँचा जा रहा है…",
     privacy: "गोपनीयता",
-    about: "Taka Plan के बारे में",
+    about: "Money Plan के बारे में",
     error: {
       denied: "Google साइन इन रद्द कर दिया गया।",
       popup: "आपके ब्राउज़र ने Google की साइन इन विंडो रोक दी। इस साइट के लिए पॉप-अप की अनुमति दें और फिर से कोशिश करें।",
       load: "Google तक नहीं पहुँच सके। अपना कनेक्शन जाँचें और फिर से कोशिश करें।",
-      server: "Google से साइन इन हो गया, लेकिन Taka Plan आपका सेशन शुरू नहीं कर सका। एक मिनट बाद फिर से कोशिश करें।",
+      server: "Google से साइन इन हो गया, लेकिन Money Plan आपका सेशन शुरू नहीं कर सका। एक मिनट बाद फिर से कोशिश करें।",
       "not-configured": "इस साइट पर Google साइन इन अभी सेट नहीं है।",
     },
   },

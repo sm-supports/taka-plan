@@ -261,7 +261,7 @@ describe("text every country sees does not assume Bangladesh", () => {
       const pattern = TAKA_WORD[l];
       if (!pattern) continue;
       const d = await getDictionary(l);
-      const bad = leafPaths(d).filter((k) => !allowed(k) && pattern.test(String(getPath(d, k)).replace(/Taka Plan/g, "")));
+      const bad = leafPaths(d).filter((k) => !allowed(k) && pattern.test(String(getPath(d, k)).replace(/Money Plan/g, "")));
       expect(bad, `${l} names the taka`).toEqual([]);
     }
   });

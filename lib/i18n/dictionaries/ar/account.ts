@@ -3,19 +3,19 @@ import type { Dictionary } from "../../types";
 /** Account: Google sign-in, sync across devices, sign-out and deleting the account. */
 export const account: Dictionary["account"] = {
   signIn: {
-    title: "سجّل الدخول إلى Taka Plan",
+    title: "سجّل الدخول إلى Money Plan",
     body: "سجّل الدخول بحسابك على Google. تُحفظ خطتك ورصيدك ومعاملاتك وميزانيتك في حسابك، فتجدها على أي هاتف أو كمبيوتر تسجّل الدخول منه.",
     gmail: "سيطلب Google أيضًا قراءة بريدك (للقراءة فقط)، حتى تُحدّث تنبيهات البنك رصيدك. يمكنك إلغاء تحديد هذا المربع ومواصلة استخدام كل شيء آخر.",
     button: "تسجيل الدخول باستخدام Google",
     working: "جارٍ تسجيل الدخول…",
     checking: "جارٍ التحقق من حسابك…",
     privacy: "الخصوصية",
-    about: "عن Taka Plan",
+    about: "عن Money Plan",
     error: {
       denied: "تم إلغاء تسجيل الدخول عبر Google.",
       popup: "منع متصفحك نافذة تسجيل الدخول من Google. اسمح بالنوافذ المنبثقة لهذا الموقع وحاول مرة أخرى.",
       load: "تعذّر الوصول إلى Google. تحقّق من اتصالك وحاول مرة أخرى.",
-      server: "تم تسجيل الدخول عبر Google، لكن تعذّر على Taka Plan بدء جلستك. حاول مرة أخرى بعد دقيقة.",
+      server: "تم تسجيل الدخول عبر Google، لكن تعذّر على Money Plan بدء جلستك. حاول مرة أخرى بعد دقيقة.",
       "not-configured": "تسجيل الدخول عبر Google غير مُعدّ على هذا الموقع بعد.",
     },
   },

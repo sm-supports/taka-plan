@@ -3,7 +3,7 @@
     "inflation_cpi": {
       "value": 0.0707,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -11,7 +11,7 @@
     "inflation_projection": {
       "value": 0.0525,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -19,7 +19,7 @@
     "policy_rate": {
       "value": 0.0875,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-26",
       "note": "Median of 5 sourced countries in South Asia."
@@ -27,7 +27,7 @@
     "savings_account_rate": {
       "value": 0.0292,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-23",
       "note": "Median of 5 sourced countries in South Asia."
@@ -35,7 +35,7 @@
     "fdr_1y_rate": {
       "value": 0.0725,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-23",
       "note": "Median of 3 sourced countries in South Asia."
@@ -43,7 +43,7 @@
     "bank_deposit_avg_rate": {
       "value": 0.0575,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-09-30",
       "note": "Median of 7 sourced countries in South Asia."
@@ -51,7 +51,7 @@
     "sanchayapatra_5y_rate": {
       "value": 0.0977,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-21",
       "note": "Median of 4 sourced countries in South Asia."
@@ -59,7 +59,7 @@
     "tbill_91d_rate": {
       "value": 0.0593,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-28",
       "note": "Median of 5 sourced countries in South Asia."
@@ -67,7 +67,7 @@
     "tbond_5y_rate": {
       "value": 0.1015,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 4 sourced countries in South Asia."
@@ -75,7 +75,7 @@
     "tbond_10y_rate": {
       "value": 0.0927,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 5 sourced countries in South Asia."
@@ -83,7 +83,7 @@
     "tax_bank_interest": {
       "value": 0.1,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-08-24",
       "note": "Median of 7 sourced countries in South Asia."
@@ -91,7 +91,7 @@
     "deposit_insurance_limit": {
       "value": 3307,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 3 sourced countries in South Asia, in US dollars."
@@ -99,7 +99,7 @@
     "equity_return_low": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -107,7 +107,7 @@
     "equity_return_base": {
       "value": 0.08,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -115,7 +115,7 @@
     "equity_return_high": {
       "value": 0.12,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -123,7 +123,7 @@
     "gold_return_low": {
       "value": 0.02,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -131,7 +131,7 @@
     "gold_return_base": {
       "value": 0.075,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -139,7 +139,7 @@
     "gold_return_high": {
       "value": 0.115,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -147,7 +147,7 @@
     "fixed_income_return_low": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -155,7 +155,7 @@
     "fixed_income_return_base": {
       "value": 0.0575,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -163,7 +163,7 @@
     "fixed_income_return_high": {
       "value": 0.07,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -171,7 +171,7 @@
     "life_claim_settlement_rate": {
       "value": 0.81,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-06-30",
       "note": "Median of 3 sourced countries in South Asia."
@@ -205,7 +205,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Table from India, the only sourced table in South Asia."
@@ -213,7 +213,7 @@
     "oop_health_share": {
       "value": 0.539,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2023-12-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -221,7 +221,7 @@
     "goal_inflation_health": {
       "value": 0.075,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -229,7 +229,7 @@
     "goal_inflation_education": {
       "value": 0.075,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -237,7 +237,7 @@
     "life_expectancy": {
       "value": 72.3,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2024-12-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -263,7 +263,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-08",
       "note": "Table from Nepal, the median of 5 sourced countries in South Asia."
@@ -287,7 +287,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Table from Bhutan, the median of 7 sourced countries in South Asia."
@@ -295,7 +295,7 @@
     "retirement_age_default": {
       "value": 60,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 7 sourced countries in South Asia."
@@ -303,7 +303,7 @@
     "retirement_age_government": {
       "value": 60,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-02",
       "note": "Median of 5 sourced countries in South Asia."
@@ -311,7 +311,7 @@
     "retirement_return_low": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -319,7 +319,7 @@
     "retirement_return_base": {
       "value": 0.0525,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -327,7 +327,7 @@
     "retirement_return_high": {
       "value": 0.0675,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -335,7 +335,7 @@
     "retirement_accumulation_return_low": {
       "value": 0.0525,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -343,7 +343,7 @@
     "retirement_accumulation_return_base": {
       "value": 0.0725,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -351,7 +351,7 @@
     "retirement_accumulation_return_high": {
       "value": 0.095,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in South Asia."
@@ -361,7 +361,7 @@
     "inflation_cpi": {
       "value": 0.0314,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 30 sourced countries in East Asia and Pacific."
@@ -369,7 +369,7 @@
     "inflation_projection": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -377,7 +377,7 @@
     "policy_rate": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 23 sourced countries in East Asia and Pacific."
@@ -385,7 +385,7 @@
     "savings_account_rate": {
       "value": 0.005,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 15 sourced countries in East Asia and Pacific."
@@ -393,7 +393,7 @@
     "fdr_3m_rate": {
       "value": 0.0124,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 14 sourced countries in East Asia and Pacific."
@@ -401,7 +401,7 @@
     "fdr_1y_rate": {
       "value": 0.0195,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 14 sourced countries in East Asia and Pacific."
@@ -409,7 +409,7 @@
     "bank_deposit_avg_rate": {
       "value": 0.0158,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-07",
       "note": "Median of 22 sourced countries in East Asia and Pacific."
@@ -417,7 +417,7 @@
     "sanchayapatra_5y_rate": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 5 sourced countries in East Asia and Pacific."
@@ -425,7 +425,7 @@
     "tbill_91d_rate": {
       "value": 0.0308,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 14 sourced countries in East Asia and Pacific."
@@ -433,7 +433,7 @@
     "tbond_5y_rate": {
       "value": 0.0334,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 12 sourced countries in East Asia and Pacific."
@@ -441,7 +441,7 @@
     "tbond_10y_rate": {
       "value": 0.0401,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 15 sourced countries in East Asia and Pacific."
@@ -449,7 +449,7 @@
     "tax_bank_interest": {
       "value": 0.1,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 22 sourced countries in East Asia and Pacific."
@@ -457,7 +457,7 @@
     "tax_sanchayapatra_profit": {
       "value": 0,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 12 sourced countries in East Asia and Pacific."
@@ -465,7 +465,7 @@
     "deposit_insurance_limit": {
       "value": 68882,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 14 sourced countries in East Asia and Pacific, in US dollars."
@@ -473,7 +473,7 @@
     "credit_card_rate_cap": {
       "value": 0.2,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 7 sourced countries in East Asia and Pacific."
@@ -481,7 +481,7 @@
     "equity_return_low": {
       "value": 0.02,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -489,7 +489,7 @@
     "equity_return_base": {
       "value": 0.057,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -497,7 +497,7 @@
     "equity_return_high": {
       "value": 0.09,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -505,7 +505,7 @@
     "gold_return_low": {
       "value": 0.02,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -513,7 +513,7 @@
     "gold_return_base": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -521,7 +521,7 @@
     "gold_return_high": {
       "value": 0.09,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -529,7 +529,7 @@
     "fixed_income_return_low": {
       "value": 0.012,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -537,7 +537,7 @@
     "fixed_income_return_base": {
       "value": 0.02,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -545,7 +545,7 @@
     "fixed_income_return_high": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -553,7 +553,7 @@
     "oop_health_share": {
       "value": 0.122,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2024-12-31",
       "note": "Median of 29 sourced countries in East Asia and Pacific."
@@ -561,7 +561,7 @@
     "goal_inflation_health": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -569,7 +569,7 @@
     "goal_inflation_education": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -577,7 +577,7 @@
     "life_expectancy": {
       "value": 71.8,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-08",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -613,7 +613,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-08",
       "note": "Table from Mongolia, the median of 27 sourced countries in East Asia and Pacific."
@@ -637,7 +637,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2025-12-31",
       "note": "Table from Myanmar, the median of 30 sourced countries in East Asia and Pacific."
@@ -645,7 +645,7 @@
     "retirement_age_default": {
       "value": 60,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 26 sourced countries in East Asia and Pacific."
@@ -653,7 +653,7 @@
     "retirement_age_government": {
       "value": 62,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 12 sourced countries in East Asia and Pacific."
@@ -661,7 +661,7 @@
     "retirement_return_low": {
       "value": 0.012,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -669,7 +669,7 @@
     "retirement_return_base": {
       "value": 0.017,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -677,7 +677,7 @@
     "retirement_return_high": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -685,7 +685,7 @@
     "retirement_accumulation_return_low": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -693,7 +693,7 @@
     "retirement_accumulation_return_base": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -701,7 +701,7 @@
     "retirement_accumulation_return_high": {
       "value": 0.065,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries in East Asia and Pacific."
@@ -711,7 +711,7 @@
     "inflation_cpi": {
       "value": 0.038,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 53 sourced countries in Europe and Central Asia."
@@ -719,7 +719,7 @@
     "inflation_projection": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -727,7 +727,7 @@
     "policy_rate": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 52 sourced countries in Europe and Central Asia."
@@ -735,7 +735,7 @@
     "savings_account_rate": {
       "value": 0.0041,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 38 sourced countries in Europe and Central Asia."
@@ -743,7 +743,7 @@
     "fdr_3m_rate": {
       "value": 0.0268,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 16 sourced countries in Europe and Central Asia."
@@ -751,7 +751,7 @@
     "fdr_1y_rate": {
       "value": 0.0254,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 41 sourced countries in Europe and Central Asia."
@@ -759,7 +759,7 @@
     "dps_rate": {
       "value": 0.0233,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-09-30",
       "note": "Median of 3 sourced countries in Europe and Central Asia."
@@ -767,7 +767,7 @@
     "bank_deposit_avg_rate": {
       "value": 0.0246,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-16",
       "note": "Median of 44 sourced countries in Europe and Central Asia."
@@ -775,7 +775,7 @@
     "sanchayapatra_5y_rate": {
       "value": 0.0432,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 14 sourced countries in Europe and Central Asia."
@@ -783,7 +783,7 @@
     "tbill_91d_rate": {
       "value": 0.0276,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 21 sourced countries in Europe and Central Asia."
@@ -791,7 +791,7 @@
     "tbond_5y_rate": {
       "value": 0.0495,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 18 sourced countries in Europe and Central Asia."
@@ -799,7 +799,7 @@
     "tbond_10y_rate": {
       "value": 0.0436,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 37 sourced countries in Europe and Central Asia."
@@ -807,7 +807,7 @@
     "tax_bank_interest": {
       "value": 0.19,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 49 sourced countries in Europe and Central Asia."
@@ -815,7 +815,7 @@
     "tax_sanchayapatra_profit": {
       "value": 0,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 26 sourced countries in Europe and Central Asia."
@@ -823,7 +823,7 @@
     "deposit_insurance_limit": {
       "value": 111719,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 46 sourced countries in Europe and Central Asia, in US dollars."
@@ -831,7 +831,7 @@
     "credit_card_rate_cap": {
       "value": 0.1723,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 30 sourced countries in Europe and Central Asia."
@@ -839,7 +839,7 @@
     "equity_return_low": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -847,7 +847,7 @@
     "equity_return_base": {
       "value": 0.06,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -855,7 +855,7 @@
     "equity_return_high": {
       "value": 0.08,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -863,7 +863,7 @@
     "gold_return_low": {
       "value": 0.01,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -871,7 +871,7 @@
     "gold_return_base": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -879,7 +879,7 @@
     "gold_return_high": {
       "value": 0.08,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -887,7 +887,7 @@
     "fixed_income_return_low": {
       "value": 0.015,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -895,7 +895,7 @@
     "fixed_income_return_base": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -903,7 +903,7 @@
     "fixed_income_return_high": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -911,7 +911,7 @@
     "oop_health_share": {
       "value": 0.218,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2024-12-31",
       "note": "Median of 52 sourced countries in Europe and Central Asia."
@@ -919,7 +919,7 @@
     "goal_inflation_health": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -927,7 +927,7 @@
     "goal_inflation_education": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -935,7 +935,7 @@
     "life_expectancy": {
       "value": 79.8,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Median of 53 sourced countries in Europe and Central Asia."
@@ -971,7 +971,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Table from Poland, the median of 51 sourced countries in Europe and Central Asia."
@@ -995,7 +995,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-12-31",
       "note": "Table from Romania, the median of 53 sourced countries in Europe and Central Asia."
@@ -1003,7 +1003,7 @@
     "retirement_age_default": {
       "value": 65,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -1011,7 +1011,7 @@
     "retirement_age_government": {
       "value": 65,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 26 sourced countries in Europe and Central Asia."
@@ -1019,7 +1019,7 @@
     "retirement_return_low": {
       "value": 0.0135,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -1027,7 +1027,7 @@
     "retirement_return_base": {
       "value": 0.0215,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -1035,7 +1035,7 @@
     "retirement_return_high": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -1043,7 +1043,7 @@
     "retirement_accumulation_return_low": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -1051,7 +1051,7 @@
     "retirement_accumulation_return_base": {
       "value": 0.041,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -1059,7 +1059,7 @@
     "retirement_accumulation_return_high": {
       "value": 0.055,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 54 sourced countries in Europe and Central Asia."
@@ -1069,7 +1069,7 @@
     "inflation_cpi": {
       "value": 0.046,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1077,7 +1077,7 @@
     "inflation_projection": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1085,7 +1085,7 @@
     "policy_rate": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 25 sourced countries in Latin America and the Caribbean."
@@ -1093,7 +1093,7 @@
     "savings_account_rate": {
       "value": 0.016,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in Latin America and the Caribbean."
@@ -1101,7 +1101,7 @@
     "fdr_3m_rate": {
       "value": 0.042,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 19 sourced countries in Latin America and the Caribbean."
@@ -1109,7 +1109,7 @@
     "fdr_1y_rate": {
       "value": 0.0441,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 20 sourced countries in Latin America and the Caribbean."
@@ -1117,7 +1117,7 @@
     "bank_deposit_avg_rate": {
       "value": 0.0342,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 29 sourced countries in Latin America and the Caribbean."
@@ -1125,7 +1125,7 @@
     "sanchayapatra_5y_rate": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 4 sourced countries in Latin America and the Caribbean."
@@ -1133,7 +1133,7 @@
     "tbill_91d_rate": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 15 sourced countries in Latin America and the Caribbean."
@@ -1141,7 +1141,7 @@
     "tbond_5y_rate": {
       "value": 0.065,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 10 sourced countries in Latin America and the Caribbean."
@@ -1149,7 +1149,7 @@
     "tbond_10y_rate": {
       "value": 0.0715,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 11 sourced countries in Latin America and the Caribbean."
@@ -1157,7 +1157,7 @@
     "tax_bank_interest": {
       "value": 0.06,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 28 sourced countries in Latin America and the Caribbean."
@@ -1165,7 +1165,7 @@
     "tax_sanchayapatra_profit": {
       "value": 0,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-23",
       "note": "Median of 9 sourced countries in Latin America and the Caribbean."
@@ -1173,7 +1173,7 @@
     "deposit_insurance_limit": {
       "value": 22625,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 18 sourced countries in Latin America and the Caribbean, in US dollars."
@@ -1181,7 +1181,7 @@
     "credit_card_rate_cap": {
       "value": 0.4102,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 9 sourced countries in Latin America and the Caribbean."
@@ -1189,7 +1189,7 @@
     "equity_return_low": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1197,7 +1197,7 @@
     "equity_return_base": {
       "value": 0.075,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1205,7 +1205,7 @@
     "equity_return_high": {
       "value": 0.1,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1213,7 +1213,7 @@
     "gold_return_low": {
       "value": 0.01,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1221,7 +1221,7 @@
     "gold_return_base": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1229,7 +1229,7 @@
     "gold_return_high": {
       "value": 0.09,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1237,7 +1237,7 @@
     "fixed_income_return_low": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1245,7 +1245,7 @@
     "fixed_income_return_base": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1253,7 +1253,7 @@
     "fixed_income_return_high": {
       "value": 0.055,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1261,7 +1261,7 @@
     "oop_health_share": {
       "value": 0.293,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2024-12-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1269,7 +1269,7 @@
     "goal_inflation_health": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1277,7 +1277,7 @@
     "goal_inflation_education": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1285,7 +1285,7 @@
     "life_expectancy": {
       "value": 74,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1321,7 +1321,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Table from Nicaragua, the median of 33 sourced countries in Latin America and the Caribbean."
@@ -1345,7 +1345,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2025-12-31",
       "note": "Table from Colombia, the median of 33 sourced countries in Latin America and the Caribbean."
@@ -1353,7 +1353,7 @@
     "retirement_age_default": {
       "value": 65,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 26 sourced countries in Latin America and the Caribbean."
@@ -1361,7 +1361,7 @@
     "retirement_age_government": {
       "value": 65,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 17 sourced countries in Latin America and the Caribbean."
@@ -1369,7 +1369,7 @@
     "retirement_return_low": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1377,7 +1377,7 @@
     "retirement_return_base": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1385,7 +1385,7 @@
     "retirement_return_high": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1393,7 +1393,7 @@
     "retirement_accumulation_return_low": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1401,7 +1401,7 @@
     "retirement_accumulation_return_base": {
       "value": 0.058,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1409,7 +1409,7 @@
     "retirement_accumulation_return_high": {
       "value": 0.075,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 33 sourced countries in Latin America and the Caribbean."
@@ -1419,7 +1419,7 @@
     "inflation_cpi": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-09-30",
       "note": "Median of 20 sourced countries in the Middle East and North Africa."
@@ -1427,7 +1427,7 @@
     "inflation_projection": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1435,7 +1435,7 @@
     "policy_rate": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 17 sourced countries in the Middle East and North Africa."
@@ -1443,7 +1443,7 @@
     "savings_account_rate": {
       "value": 0.011,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-09-30",
       "note": "Median of 6 sourced countries in the Middle East and North Africa."
@@ -1451,7 +1451,7 @@
     "fdr_1y_rate": {
       "value": 0.0312,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-09-30",
       "note": "Median of 6 sourced countries in the Middle East and North Africa."
@@ -1459,7 +1459,7 @@
     "bank_deposit_avg_rate": {
       "value": 0.0435,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-09-30",
       "note": "Median of 14 sourced countries in the Middle East and North Africa."
@@ -1467,7 +1467,7 @@
     "tbill_91d_rate": {
       "value": 0.0333,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 4 sourced countries in the Middle East and North Africa."
@@ -1475,7 +1475,7 @@
     "tbond_5y_rate": {
       "value": 0.0338,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 3 sourced countries in the Middle East and North Africa."
@@ -1483,7 +1483,7 @@
     "tbond_10y_rate": {
       "value": 0.0419,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 5 sourced countries in the Middle East and North Africa."
@@ -1491,7 +1491,7 @@
     "tax_bank_interest": {
       "value": 0,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 13 sourced countries in the Middle East and North Africa."
@@ -1499,7 +1499,7 @@
     "tax_sanchayapatra_profit": {
       "value": 0,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 8 sourced countries in the Middle East and North Africa."
@@ -1507,7 +1507,7 @@
     "deposit_insurance_limit": {
       "value": 53191,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 3 sourced countries in the Middle East and North Africa, in US dollars."
@@ -1515,7 +1515,7 @@
     "credit_card_rate_cap": {
       "value": 0.1825,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 3 sourced countries in the Middle East and North Africa."
@@ -1523,7 +1523,7 @@
     "equity_return_low": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1531,7 +1531,7 @@
     "equity_return_base": {
       "value": 0.065,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1539,7 +1539,7 @@
     "equity_return_high": {
       "value": 0.1,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1547,7 +1547,7 @@
     "gold_return_low": {
       "value": 0,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1555,7 +1555,7 @@
     "gold_return_base": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1563,7 +1563,7 @@
     "gold_return_high": {
       "value": 0.08,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1571,7 +1571,7 @@
     "fixed_income_return_low": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1579,7 +1579,7 @@
     "fixed_income_return_base": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1587,7 +1587,7 @@
     "fixed_income_return_high": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1595,7 +1595,7 @@
     "oop_health_share": {
       "value": 0.309,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2023-12-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1603,7 +1603,7 @@
     "goal_inflation_health": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1611,7 +1611,7 @@
     "goal_inflation_education": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1619,7 +1619,7 @@
     "life_expectancy": {
       "value": 77.9,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1655,7 +1655,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Table from Jordan, the median of 21 sourced countries in the Middle East and North Africa."
@@ -1679,7 +1679,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2025-12-31",
       "note": "Table from Jordan, the median of 21 sourced countries in the Middle East and North Africa."
@@ -1687,7 +1687,7 @@
     "retirement_age_default": {
       "value": 60,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 9 sourced countries in the Middle East and North Africa."
@@ -1695,7 +1695,7 @@
     "retirement_age_government": {
       "value": 62,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 4 sourced countries in the Middle East and North Africa."
@@ -1703,7 +1703,7 @@
     "retirement_return_low": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1711,7 +1711,7 @@
     "retirement_return_base": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1719,7 +1719,7 @@
     "retirement_return_high": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1727,7 +1727,7 @@
     "retirement_accumulation_return_low": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1735,7 +1735,7 @@
     "retirement_accumulation_return_base": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1743,7 +1743,7 @@
     "retirement_accumulation_return_high": {
       "value": 0.07,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 21 sourced countries in the Middle East and North Africa."
@@ -1781,7 +1781,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Table from United States, the median of 2 sourced countries in North America."
@@ -1805,7 +1805,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2025-12-31",
       "note": "Table from Canada, the median of 2 sourced countries in North America."
@@ -1815,7 +1815,7 @@
     "inflation_cpi": {
       "value": 0.054,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 47 sourced countries in Sub-Saharan Africa."
@@ -1823,7 +1823,7 @@
     "inflation_projection": {
       "value": 0.0475,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -1831,7 +1831,7 @@
     "policy_rate": {
       "value": 0.07,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 45 sourced countries in Sub-Saharan Africa."
@@ -1839,7 +1839,7 @@
     "savings_account_rate": {
       "value": 0.025,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-26",
       "note": "Median of 26 sourced countries in Sub-Saharan Africa."
@@ -1847,7 +1847,7 @@
     "fdr_3m_rate": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-26",
       "note": "Median of 19 sourced countries in Sub-Saharan Africa."
@@ -1855,7 +1855,7 @@
     "fdr_1y_rate": {
       "value": 0.0503,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-26",
       "note": "Median of 13 sourced countries in Sub-Saharan Africa."
@@ -1863,7 +1863,7 @@
     "dps_rate": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-06-30",
       "note": "Median of 7 sourced countries in Sub-Saharan Africa."
@@ -1871,7 +1871,7 @@
     "bank_deposit_avg_rate": {
       "value": 0.0515,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-09-30",
       "note": "Median of 40 sourced countries in Sub-Saharan Africa."
@@ -1879,7 +1879,7 @@
     "sanchayapatra_5y_rate": {
       "value": 0.1,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 3 sourced countries in Sub-Saharan Africa."
@@ -1887,7 +1887,7 @@
     "tbill_91d_rate": {
       "value": 0.0653,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 32 sourced countries in Sub-Saharan Africa."
@@ -1895,7 +1895,7 @@
     "tbond_5y_rate": {
       "value": 0.0946,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 31 sourced countries in Sub-Saharan Africa."
@@ -1903,7 +1903,7 @@
     "tbond_10y_rate": {
       "value": 0.1085,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 20 sourced countries in Sub-Saharan Africa."
@@ -1911,7 +1911,7 @@
     "tax_bank_interest": {
       "value": 0.1,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 27 sourced countries in Sub-Saharan Africa."
@@ -1919,7 +1919,7 @@
     "tax_sanchayapatra_profit": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-27",
       "note": "Median of 9 sourced countries in Sub-Saharan Africa."
@@ -1927,7 +1927,7 @@
     "deposit_insurance_limit": {
       "value": 2996,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 24 sourced countries in Sub-Saharan Africa, in US dollars."
@@ -1935,7 +1935,7 @@
     "credit_card_rate_cap": {
       "value": 0.14,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-09-30",
       "note": "Median of 12 sourced countries in Sub-Saharan Africa."
@@ -1943,7 +1943,7 @@
     "equity_return_low": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -1951,7 +1951,7 @@
     "equity_return_base": {
       "value": 0.08,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -1959,7 +1959,7 @@
     "equity_return_high": {
       "value": 0.12,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -1967,7 +1967,7 @@
     "gold_return_low": {
       "value": 0.01,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -1975,7 +1975,7 @@
     "gold_return_base": {
       "value": 0.0625,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -1983,7 +1983,7 @@
     "gold_return_high": {
       "value": 0.11,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -1991,7 +1991,7 @@
     "fixed_income_return_low": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -1999,7 +1999,7 @@
     "fixed_income_return_base": {
       "value": 0.0475,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2007,7 +2007,7 @@
     "fixed_income_return_high": {
       "value": 0.0675,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2015,7 +2015,7 @@
     "oop_health_share": {
       "value": 0.324,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2023-12-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2023,7 +2023,7 @@
     "goal_inflation_health": {
       "value": 0.06,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2031,7 +2031,7 @@
     "goal_inflation_education": {
       "value": 0.06,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2039,7 +2039,7 @@
     "life_expectancy": {
       "value": 64.3,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2075,7 +2075,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-01",
       "note": "Table from Burundi, the median of 48 sourced countries in Sub-Saharan Africa."
@@ -2099,7 +2099,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2025-12-31",
       "note": "Table from Liberia, the median of 48 sourced countries in Sub-Saharan Africa."
@@ -2107,7 +2107,7 @@
     "retirement_age_default": {
       "value": 60,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 34 sourced countries in Sub-Saharan Africa."
@@ -2115,7 +2115,7 @@
     "retirement_age_government": {
       "value": 60,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 20 sourced countries in Sub-Saharan Africa."
@@ -2123,7 +2123,7 @@
     "retirement_return_low": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2131,7 +2131,7 @@
     "retirement_return_base": {
       "value": 0.0425,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2139,7 +2139,7 @@
     "retirement_return_high": {
       "value": 0.0575,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2147,7 +2147,7 @@
     "retirement_accumulation_return_low": {
       "value": 0.04,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2155,7 +2155,7 @@
     "retirement_accumulation_return_base": {
       "value": 0.065,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2163,7 +2163,7 @@
     "retirement_accumulation_return_high": {
       "value": 0.0875,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 48 sourced countries in Sub-Saharan Africa."
@@ -2173,7 +2173,7 @@
     "inflation_cpi": {
       "value": 0.041,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 193 sourced countries worldwide."
@@ -2181,7 +2181,7 @@
     "inflation_projection": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2189,7 +2189,7 @@
     "policy_rate": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 169 sourced countries worldwide."
@@ -2197,7 +2197,7 @@
     "savings_account_rate": {
       "value": 0.0126,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 113 sourced countries worldwide."
@@ -2205,7 +2205,7 @@
     "fdr_3m_rate": {
       "value": 0.033,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 73 sourced countries worldwide."
@@ -2213,7 +2213,7 @@
     "fdr_1y_rate": {
       "value": 0.0291,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 99 sourced countries worldwide."
@@ -2221,7 +2221,7 @@
     "dps_rate": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-01",
       "note": "Median of 13 sourced countries worldwide."
@@ -2229,7 +2229,7 @@
     "bank_deposit_avg_rate": {
       "value": 0.0321,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 156 sourced countries worldwide."
@@ -2237,7 +2237,7 @@
     "sanchayapatra_5y_rate": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 31 sourced countries worldwide."
@@ -2245,7 +2245,7 @@
     "tbill_91d_rate": {
       "value": 0.041,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 93 sourced countries worldwide."
@@ -2253,7 +2253,7 @@
     "tbond_5y_rate": {
       "value": 0.0724,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 80 sourced countries worldwide."
@@ -2261,7 +2261,7 @@
     "tbond_10y_rate": {
       "value": 0.0536,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-30",
       "note": "Median of 95 sourced countries worldwide."
@@ -2269,7 +2269,7 @@
     "tax_bank_interest": {
       "value": 0.1,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 148 sourced countries worldwide."
@@ -2277,7 +2277,7 @@
     "tax_sanchayapatra_profit": {
       "value": 0,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 67 sourced countries worldwide."
@@ -2285,7 +2285,7 @@
     "deposit_insurance_limit": {
       "value": 38551,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 110 sourced countries worldwide, in US dollars."
@@ -2293,7 +2293,7 @@
     "credit_card_rate_cap": {
       "value": 0.1813,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 64 sourced countries worldwide."
@@ -2301,7 +2301,7 @@
     "equity_return_low": {
       "value": 0.03,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2309,7 +2309,7 @@
     "equity_return_base": {
       "value": 0.07,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2317,7 +2317,7 @@
     "equity_return_high": {
       "value": 0.1,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2325,7 +2325,7 @@
     "gold_return_low": {
       "value": 0.01,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2333,7 +2333,7 @@
     "gold_return_base": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2341,7 +2341,7 @@
     "gold_return_high": {
       "value": 0.09,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2349,7 +2349,7 @@
     "fixed_income_return_low": {
       "value": 0.02,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2357,7 +2357,7 @@
     "fixed_income_return_base": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2365,7 +2365,7 @@
     "fixed_income_return_high": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2373,7 +2373,7 @@
     "life_claim_settlement_rate": {
       "value": 0.915,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-06-30",
       "note": "Median of 6 sourced countries worldwide."
@@ -2407,7 +2407,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Table from India, the only sourced table worldwide."
@@ -2415,7 +2415,7 @@
     "health_hospitalisation_cost": {
       "value": 858,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 6 sourced countries worldwide, in US dollars."
@@ -2423,7 +2423,7 @@
     "oop_health_share": {
       "value": 0.276,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2024-12-31",
       "note": "Median of 193 sourced countries worldwide."
@@ -2431,7 +2431,7 @@
     "goal_inflation_health": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2439,7 +2439,7 @@
     "goal_inflation_education": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2447,7 +2447,7 @@
     "life_expectancy": {
       "value": 73.8,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-08",
       "note": "Median of 196 sourced countries worldwide."
@@ -2483,7 +2483,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-07-08",
       "note": "Table from Brunei, the median of 187 sourced countries worldwide."
@@ -2499,7 +2499,7 @@
         ]
       },
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-12-31",
       "note": "Table from Tuvalu, the median of 194 sourced countries worldwide."
@@ -2507,7 +2507,7 @@
     "retirement_age_default": {
       "value": 64,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 158 sourced countries worldwide."
@@ -2515,7 +2515,7 @@
     "retirement_age_government": {
       "value": 65,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 86 sourced countries worldwide."
@@ -2523,7 +2523,7 @@
     "retirement_return_low": {
       "value": 0.02,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2531,7 +2531,7 @@
     "retirement_return_base": {
       "value": 0.034,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2539,7 +2539,7 @@
     "retirement_return_high": {
       "value": 0.045,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2547,7 +2547,7 @@
     "retirement_accumulation_return_low": {
       "value": 0.035,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2555,7 +2555,7 @@
     "retirement_accumulation_return_base": {
       "value": 0.05,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."
@@ -2563,7 +2563,7 @@
     "retirement_accumulation_return_high": {
       "value": 0.07,
       "status": "assumption",
-      "sourceName": "Taka Plan (our assumption)",
+      "sourceName": "Money Plan (our assumption)",
       "sourceUrl": "docs/CONTRACTS-V2.md",
       "asOf": "2026-10-31",
       "note": "Median of 197 sourced countries worldwide."

@@ -3,19 +3,19 @@ import type { Dictionary } from "../../types";
 /** Account: Google sign-in, sync across devices, sign-out and deleting the account. */
 export const account: Dictionary["account"] = {
   signIn: {
-    title: "Вход в Taka Plan",
+    title: "Вход в Money Plan",
     body: "Войдите через аккаунт Google. Ваш план, баланс, операции и бюджет сохраняются в вашем аккаунте, поэтому они будут на любом телефоне или компьютере, где вы войдёте.",
     gmail: "Google также попросит доступ к вашей почте (только чтение), чтобы уведомления банка обновляли баланс. Эту галочку можно снять, и всё остальное будет работать.",
     button: "Войти через Google",
     working: "Входим…",
     checking: "Проверяем ваш аккаунт…",
     privacy: "Конфиденциальность",
-    about: "О Taka Plan",
+    about: "О Money Plan",
     error: {
       denied: "Вход через Google отменён.",
       popup: "Браузер заблокировал окно входа Google. Разрешите всплывающие окна для этого сайта и попробуйте снова.",
       load: "Не удалось связаться с Google. Проверьте подключение и попробуйте снова.",
-      server: "Вход через Google выполнен, но Taka Plan не смог начать сеанс. Попробуйте снова через минуту.",
+      server: "Вход через Google выполнен, но Money Plan не смог начать сеанс. Попробуйте снова через минуту.",
       "not-configured": "Вход через Google на этом сайте пока не настроен.",
     },
   },

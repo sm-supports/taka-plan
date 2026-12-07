@@ -182,9 +182,13 @@ describe("withCountry", () => {
 });
 
 describe("displaySourceName", () => {
-  it("shows our own docs/ sources as Taka Plan's assumption", () => {
+  it("shows our own docs/ sources as Money Plan's assumption", () => {
     expect(displaySourceName("PRD.md section 4", "docs/PRD.md#m7")).toBe(OUR_ASSUMPTION_SOURCE);
     expect(displaySourceName("Bangladesh Bank", "https://www.bb.org.bd/")).toBe("Bangladesh Bank");
+  });
+
+  it("shows names saved under the old app name (Taka Plan) with the new one", () => {
+    expect(displaySourceName("Taka Plan mix of the PNG assumptions", "https://data.worldbank.org/")).toBe("Money Plan mix of the PNG assumptions");
   });
 });
 

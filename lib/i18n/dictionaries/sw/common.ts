@@ -51,7 +51,7 @@
 import type { Dictionary } from "../../types";
 
 export const common: Dictionary["common"] = {
-  appName: "Taka Plan",
+  appName: "Money Plan",
   tagline: "Kiasi unachohitaji kwa kila lengo, na mahali pa kukiweka kila mwezi.",
   loading: "Inapakia…",
   yes: "Ndiyo",
@@ -164,7 +164,7 @@ export const common: Dictionary["common"] = {
   ratesVersion: "Viwango v{version}, {asOf}",
   mayBeOutdated: "Huenda vimepitwa na wakati",
   ourAssumption: "Makisio yetu",
-  ourSource: "Taka Plan (makisio yetu)",
+  ourSource: "Money Plan (makisio yetu)",
   source: "Chanzo",
   asOf: "Kufikia {date}",
   range: "Kati ya {low}–{high}",
@@ -177,7 +177,7 @@ export const common: Dictionary["common"] = {
       "Makadirio kwa ajili ya kujifunza tu; si ushauri wa kifedha, wa kodi wala wa kisheria. Viwango hubadilika — wasiliana na benki au kampuni yako ya bima kabla ya kuchukua hatua. Faida za zamani hazitabiri faida za baadaye.",
     title: "Kabla hujaanza",
     body:
-      "Taka Plan inatoa makadirio kwa ajili ya kujifunza tu. Si ushauri wa kifedha, wa kodi wala wa kisheria, na haitaji kamwe jina la benki, mfuko au kampuni ya bima. Viwango na sheria za kodi hubadilika mara kadhaa kwa mwaka, kwa hiyo wasiliana na benki au kampuni yako ya bima kabla ya kutumia namba yoyote hapa. Faida za zamani hazitabiri faida za baadaye. Majibu yako yanahifadhiwa kwenye akaunti yako.",
+      "Money Plan inatoa makadirio kwa ajili ya kujifunza tu. Si ushauri wa kifedha, wa kodi wala wa kisheria, na haitaji kamwe jina la benki, mfuko au kampuni ya bima. Viwango na sheria za kodi hubadilika mara kadhaa kwa mwaka, kwa hiyo wasiliana na benki au kampuni yako ya bima kabla ya kutumia namba yoyote hapa. Faida za zamani hazitabiri faida za baadaye. Majibu yako yanahifadhiwa kwenye akaunti yako.",
     accept: "Nimeelewa",
   },
 

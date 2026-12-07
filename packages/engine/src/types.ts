@@ -1,5 +1,5 @@
 /**
- * Shared primitive types for the Taka Plan calculation engine.
+ * Shared primitive types for the Money Plan calculation engine.
  * This package is pure TypeScript: no React, no DOM, no I/O.
  */
 

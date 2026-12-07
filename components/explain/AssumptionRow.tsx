@@ -1,7 +1,7 @@
 "use client";
 /**
  * One rates-table row inside "Why this number?": label, value, as-of date, source link and stale /
- * assumption tags. A source in our own docs/ reads "Taka Plan (our assumption)"; the row's internal
+ * assumption tags. A source in our own docs/ reads "Money Plan (our assumption)"; the row's internal
  * research note is never shown. In Bangla, source names get Bangla institution names and digits.
  */
 import type { Assumption } from "@taka/engine";

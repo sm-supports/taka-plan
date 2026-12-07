@@ -56,7 +56,7 @@ export const money: Dictionary["money"] = {
       denied: "Masuk dengan Google dibatalkan.",
       popup: "Browser Anda memblokir jendela masuk Google. Izinkan pop-up untuk situs ini lalu coba lagi.",
       load: "Tidak bisa terhubung ke Google. Periksa koneksi Anda lalu coba lagi.",
-      scope: "Taka Plan perlu izin membaca email Anda untuk menemukan notifikasi bank. Masuk lagi dan centang kotaknya.",
+      scope: "Money Plan perlu izin membaca email Anda untuk menemukan notifikasi bank. Masuk lagi dan centang kotaknya.",
       api: "Gmail tidak bisa dibaca saat ini. Coba lagi sebentar lagi.",
     },
     senders: {

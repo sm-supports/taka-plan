@@ -108,7 +108,7 @@ export function assumptionLabel(a: Pick<Assumption, "labelEn" | "labelBn">, loca
   return bn || a.labelEn;
 }
 
-/** Source name to show: "Taka Plan (our assumption)" for our own docs/ sources, else the row's source. */
+/** Source name to show: "Money Plan (our assumption)" for our own docs/ sources, else the row's source. */
 export function assumptionSource(a: Pick<Assumption, "sourceName" | "sourceUrl">): string {
   return displaySourceName(a.sourceName, a.sourceUrl);
 }

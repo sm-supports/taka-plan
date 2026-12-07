@@ -1,4 +1,4 @@
-# Taka Plan v2 contracts (Stage 0, 31 Oct 2026)
+# Money Plan v2 contracts (Stage 0, 31 Oct 2026)
 
 What every v2 slice codes against. Read with [ARCHITECTURE.md](ARCHITECTURE.md), [TOOLING.md](TOOLING.md) and the PRDs ([insurance](PRD-insurance.md), [allocation](PRD-allocation.md), [retirement](PRD-retirement.md)).
 

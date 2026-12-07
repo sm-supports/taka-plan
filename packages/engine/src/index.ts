@@ -1,4 +1,4 @@
-// Taka Plan calculation engine. Pure TypeScript: no React, no DOM, no I/O.
+// Money Plan calculation engine. Pure TypeScript: no React, no DOM, no I/O.
 export * from "./types";
 export * from "./money";
 export * from "./format";

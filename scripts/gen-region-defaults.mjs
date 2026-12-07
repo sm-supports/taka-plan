@@ -40,7 +40,7 @@ export const UNKNOWN_MEANS_NULL = ["gratuity_rule", "public_pension_scheme", "ol
 export const MIN_COUNTRIES = 3;
 /** The base country (overlay.ts BASE_COUNTRY): its numbers count in medians, its tables are never copied. */
 export const BASE_COUNTRY = "BD";
-export const SOURCE_NAME = "Taka Plan (our assumption)";
+export const SOURCE_NAME = "Money Plan (our assumption)";
 export const SOURCE_URL = "docs/CONTRACTS-V2.md";
 
 /** COUNTRY_FIELDS keys and kinds, read from fields.ts (a .mjs build script cannot import TypeScript). */

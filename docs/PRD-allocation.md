@@ -191,7 +191,7 @@ The MVP ships the risk check, the age-based split with its instrument map, and t
 
 1. **MVP:** onboarding with the gate check, F1 risk check, F2 allocation, F3 instrument map, F5 projection, rates admin, Bangla and English.
 2. **v1.1:** F4 rebalancer, phone sign-in, saved holdings, yearly rebalance reminder.
-3. **v2:** goal-based splits (several goals with different horizons), halal-only mode (Islamic deposits, Sukuk, Shariah funds), merge into the wider Taka Plan app.
+3. **v2:** goal-based splits (several goals with different horizons), halal-only mode (Islamic deposits, Sukuk, Shariah funds), merge into the wider Money Plan app.
 
 **Success metrics (first 90 days):**
 
@@ -210,4 +210,4 @@ The MVP ships the risk check, the age-based split with its instrument map, and t
 - [ ] How are capital gains on listed shares and mutual fund units taxed for individuals in FY2026-27? Not yet researched.
 - [ ] Are the 2020 Sanchayapatra investment caps still in force?
 - [ ] Should gold be optional (0% allowed) for users who see it as jewellery only?
-- [ ] Ship separately or as part of Taka Plan? Final name ("Mix Check" is a placeholder).
+- [ ] Ship separately or as part of Money Plan? Final name ("Mix Check" is a placeholder).

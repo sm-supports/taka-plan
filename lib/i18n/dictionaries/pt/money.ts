@@ -56,7 +56,7 @@ export const money: Dictionary["money"] = {
       denied: "O login com o Google foi cancelado.",
       popup: "Seu navegador bloqueou a janela de login do Google. Permita pop-ups para este site e tente de novo.",
       load: "Não foi possível acessar o Google. Verifique sua conexão e tente de novo.",
-      scope: "O Taka Plan precisa de permissão para ler seu e-mail e encontrar os alertas do banco. Faça login de novo e marque a caixa.",
+      scope: "O Money Plan precisa de permissão para ler seu e-mail e encontrar os alertas do banco. Faça login de novo e marque a caixa.",
       api: "Não foi possível ler o Gmail agora. Tente de novo em um minuto.",
     },
     senders: {

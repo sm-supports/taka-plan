@@ -10,7 +10,7 @@ import { expect, test } from "@playwright/test";
 const BASE_URL = process.env.BASE_URL;
 const EXPECT_PLAN = process.env.E2E_EXPECT_PLAN === "1";
 /** Bangla headline "মাসে ৳X সঞ্চয় করুন" once the engine is wired; app name until then. */
-const HEADLINE = EXPECT_PLAN ? /সঞ্চয় করুন/ : /সঞ্চয় করুন|টাকা প্ল্যান/;
+const HEADLINE = EXPECT_PLAN ? /সঞ্চয় করুন/ : /সঞ্চয় করুন|মানি প্ল্যান/;
 
 test.describe("offline", () => {
   test.skip(!BASE_URL, "needs BASE_URL pointing at a production build (npm run build && npm run preview)");

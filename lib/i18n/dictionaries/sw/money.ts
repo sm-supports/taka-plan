@@ -56,7 +56,7 @@ export const money: Dictionary["money"] = {
       denied: "Kuingia kwa Google kumesitishwa.",
       popup: "Kivinjari chako kimezuia dirisha la kuingia la Google. Ruhusu madirisha ibukizi kwa tovuti hii kisha ujaribu tena.",
       load: "Imeshindwa kufikia Google. Angalia muunganisho wako kisha ujaribu tena.",
-      scope: "Taka Plan inahitaji ruhusa ya kusoma barua pepe zako ili kupata taarifa za benki. Ingia tena na uweke alama kwenye kisanduku.",
+      scope: "Money Plan inahitaji ruhusa ya kusoma barua pepe zako ili kupata taarifa za benki. Ingia tena na uweke alama kwenye kisanduku.",
       api: "Imeshindwa kusoma Gmail kwa sasa. Jaribu tena baada ya dakika moja.",
     },
     senders: {

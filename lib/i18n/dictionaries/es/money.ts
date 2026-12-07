@@ -56,7 +56,7 @@ export const money: Dictionary["money"] = {
       denied: "Se canceló el inicio de sesión con Google.",
       popup: "Tu navegador bloqueó la ventana de inicio de sesión de Google. Permite las ventanas emergentes para este sitio e inténtalo de nuevo.",
       load: "No se pudo conectar con Google. Revisa tu conexión e inténtalo de nuevo.",
-      scope: "Taka Plan necesita permiso para leer tu correo y encontrar los avisos bancarios. Vuelve a iniciar sesión y marca la casilla.",
+      scope: "Money Plan necesita permiso para leer tu correo y encontrar los avisos bancarios. Vuelve a iniciar sesión y marca la casilla.",
       api: "No se pudo leer Gmail ahora. Inténtalo de nuevo en un minuto.",
     },
     senders: {

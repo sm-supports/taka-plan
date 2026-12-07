@@ -44,7 +44,7 @@ import type { Dictionary } from "../../types";
 
 /** Shared strings: app chrome, buttons, status labels, instrument names, enum labels, disclaimer. */
 export const common: Dictionary["common"] = {
-  appName: "Taka Plan",
+  appName: "Money Plan",
   tagline: "Berapa yang Anda butuhkan untuk tiap tujuan, dan ke mana menaruhnya setiap bulan.",
   loading: "Memuat…",
   yes: "Ya",
@@ -157,7 +157,7 @@ export const common: Dictionary["common"] = {
   ratesVersion: "Suku bunga v{version}, {asOf}",
   mayBeOutdated: "Mungkin sudah usang",
   ourAssumption: "Asumsi kami",
-  ourSource: "Taka Plan (asumsi kami)",
+  ourSource: "Money Plan (asumsi kami)",
   source: "Sumber",
   asOf: "Per {date}",
   range: "Rentang {low}–{high}",
@@ -170,7 +170,7 @@ export const common: Dictionary["common"] = {
       "Perkiraan untuk edukasi saja; bukan nasihat keuangan, pajak, atau hukum. Suku bunga berubah — tanyakan ke bank atau perusahaan asuransi Anda sebelum bertindak. Imbal hasil masa lalu tidak menjamin imbal hasil masa depan.",
     title: "Sebelum Anda mulai",
     body:
-      "Taka Plan memberi perkiraan untuk edukasi saja. Ini bukan nasihat keuangan, pajak, atau hukum, dan tidak pernah menyebut nama bank, reksa dana, atau perusahaan asuransi. Suku bunga dan aturan pajak berubah beberapa kali setahun, jadi tanyakan ke bank atau perusahaan asuransi Anda sebelum bertindak berdasarkan angka di sini. Imbal hasil masa lalu tidak menjamin imbal hasil masa depan. Jawaban Anda disimpan di akun Anda.",
+      "Money Plan memberi perkiraan untuk edukasi saja. Ini bukan nasihat keuangan, pajak, atau hukum, dan tidak pernah menyebut nama bank, reksa dana, atau perusahaan asuransi. Suku bunga dan aturan pajak berubah beberapa kali setahun, jadi tanyakan ke bank atau perusahaan asuransi Anda sebelum bertindak berdasarkan angka di sini. Imbal hasil masa lalu tidak menjamin imbal hasil masa depan. Jawaban Anda disimpan di akun Anda.",
     accept: "Saya mengerti",
   },
 

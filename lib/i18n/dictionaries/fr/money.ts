@@ -56,7 +56,7 @@ export const money: Dictionary["money"] = {
       denied: "La connexion Google a été annulée.",
       popup: "Votre navigateur a bloqué la fenêtre de connexion Google. Autorisez les fenêtres pop-up pour ce site et réessayez.",
       load: "Impossible de joindre Google. Vérifiez votre connexion et réessayez.",
-      scope: "Taka Plan a besoin de l'autorisation de lire vos e-mails pour trouver les alertes bancaires. Reconnectez-vous et cochez la case.",
+      scope: "Money Plan a besoin de l'autorisation de lire vos e-mails pour trouver les alertes bancaires. Reconnectez-vous et cochez la case.",
       api: "Impossible de lire Gmail pour le moment. Réessayez dans une minute.",
     },
     senders: {

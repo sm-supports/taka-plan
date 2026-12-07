@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return { title: `${dict.about.title} · Taka Plan` };
+  return { title: `${dict.about.title} · Money Plan` };
 }
 
 export default async function AboutPage({ params }: Params) {

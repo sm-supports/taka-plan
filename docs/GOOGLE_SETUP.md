@@ -1,6 +1,6 @@
 # Setting up Google sign-in
 
-Taka Plan's accounts use **Sign in with Google** only. That one sign-in does two things:
+Money Plan's accounts use **Sign in with Google** only. That one sign-in does two things:
 
 - it creates the user's account, so their answers are saved on our server (D1) and follow them to any device;
 - it gives read-only Gmail access, so the money tracker can read bank alert emails. The emails are read in the browser and never sent to our server.
@@ -10,7 +10,7 @@ Until a client id is set, the site runs with no sign-in at all and keeps answers
 ## 1. Create a Google Cloud project
 
 1. Go to <https://console.cloud.google.com/> and sign in with the Google account that will own the app.
-2. Click the project picker at the top → **New project**. Name it `Taka Plan`, then **Create**, and make sure it is selected.
+2. Click the project picker at the top → **New project**. Name it `Money Plan`, then **Create**, and make sure it is selected.
 
 ## 2. Turn on the Gmail API
 
@@ -22,13 +22,13 @@ Until a client id is set, the site runs with no sign-in at all and keeps answers
 ## 3. Set up the consent screen (Google Auth Platform)
 
 1. **APIs & Services → OAuth consent screen** (now called **Google Auth Platform**). Click **Get started**.
-2. **App information**: App name `Taka Plan`, user support email = your address.
+2. **App information**: App name `Money Plan`, user support email = your address.
 3. **Audience**: **External**.
 4. **Contact information**: your address. Agree to the policy and **Create**.
 5. **Branding** (left menu):
-   - App home page: `https://taka-plan.pages.dev`
-   - Privacy policy: `https://taka-plan.pages.dev/en/privacy`
-   - Authorised domain: `taka-plan.pages.dev`
+   - App home page: `https://moneyplan.tech`
+   - Privacy policy: `https://moneyplan.tech/en/privacy`
+   - Authorised domain: `moneyplan.tech`
    - Upload the logo if you like (a logo triggers brand review; it can be added later).
 6. **Data access → Add or remove scopes**. Tick:
    - `openid`
@@ -44,11 +44,12 @@ Leave the publishing status on **Testing**. In Testing mode only the test users 
 ## 4. Create the OAuth client
 
 1. **Clients** (or **APIs & Services → Credentials**) → **Create client**.
-2. Application type: **Web application**. Name: `Taka Plan web`.
+2. Application type: **Web application**. Name: `Money Plan web`.
 3. **Authorised JavaScript origins** → add:
-   - `https://taka-plan.pages.dev`
+   - `https://moneyplan.tech`
+   - `https://www.moneyplan.tech`
+   - `https://taka-plan.pages.dev` (the Pages address still works)
    - `http://localhost:8788` (the local preview)
-   - add a custom domain here too if you put one in front of the site later.
 4. **Authorised redirect URIs**: leave empty. The sign-in uses a pop-up, not a redirect.
 5. **Create**. Copy the **Client ID** (it ends in `.apps.googleusercontent.com`). You do not need the client secret: don't put it anywhere.
 
@@ -77,10 +78,10 @@ and run `npm run db:migrate:local` once.
 
 ## 6. Check it
 
-1. Open <https://taka-plan.pages.dev/en> in a private window. You should see **Sign in to Taka Plan**.
+1. Open <https://moneyplan.tech/en> in a private window. You should see **Sign in to Money Plan**.
 2. Sign in with a test user. Google shows the consent screen with "Read your email messages and settings"; allow it.
 3. The app opens, the footer shows your address and **Saved to your account**, and **Your money** shows Gmail connected.
-4. `curl https://taka-plan.pages.dev/api/auth/session` should answer `{"user":null,"configured":true}`.
+4. `curl https://moneyplan.tech/api/auth/session` should answer `{"user":null,"configured":true}`.
 
 If the pop-up says **Error 400: redirect_uri_mismatch** or **origin not allowed**, the site's address is missing from the Authorised JavaScript origins (step 4.3). **Access blocked: app has not completed verification** means the address isn't a test user (step 3.7).
 
@@ -88,7 +89,7 @@ If the pop-up says **Error 400: redirect_uri_mismatch** or **origin not allowed*
 
 `gmail.readonly` is a **restricted** scope. Before anyone outside the test list can sign in, Google has to verify the app:
 
-1. Verify you own the domain in Google Search Console. A `*.pages.dev` address can't be verified, so this needs a custom domain (e.g. `taka-plan.smsupports.com`). Add it to the origins, branding and authorised domains first.
+1. Verify you own `moneyplan.tech` in Google Search Console (Domain property, a TXT record in Cloudflare DNS).
 2. **Audience → Publish app**, then submit for verification: explain why the app needs Gmail (reading bank alert emails to update the balance), and include a short screen recording of sign-in and the money tracker.
 3. Pass the yearly **CASA** security assessment by a Google-approved assessor (Tier 2; usually a paid scan).
 

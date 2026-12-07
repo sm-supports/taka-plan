@@ -4,7 +4,7 @@
  * snapshot (useCountryRates): the after-tax / after-inflation example and the "Sources and
  * assumptions" list. Rows that do not apply to the country (snapshot.country.notApplicable) are
  * hidden; JSON-valued rows are shown as small tables or summaries by shape, never as raw JSON;
- * our own docs/ sources read "Taka Plan (our assumption)".
+ * our own docs/ sources read "Money Plan (our assumption)".
  */
 import {
   BASE_COUNTRY,
