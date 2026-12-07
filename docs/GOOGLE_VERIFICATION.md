@@ -26,7 +26,7 @@ Google Auth Platform → **Audience** → Publishing status **Testing** → **Pu
 
 **gmail.readonly**
 
-> Money Plan is a free personal-finance planner. Its "Your money" page keeps the user's bank balance and a transaction log up to date from the credit and debit alert emails their bank sends to their Gmail. The app searches only for messages from known bank alert senders (and senders the user adds), reads each alert's text in the user's browser to find the amount, direction (credit or debit), date and available balance, and adds a transaction. Only those extracted figures are saved to the user's Money Plan account; the email content never reaches our server. The app never sends, modifies or deletes email. A narrower scope does not work: gmail.metadata cannot read the message body that contains the amount, and the alerts arrive from banks, so the app cannot create them through a narrower API. The user can disconnect Gmail in the app at any time.
+> Money Plan is a free personal-finance planner. Its "Your money" page keeps the user's bank balance and a transaction log up to date from the credit and debit alert emails their bank sends to their Gmail. The app searches only for messages from known bank alert senders (and senders the user adds), reads each alert's text in the user's browser to find the amount, direction (credit or debit), date and available balance, and adds a transaction. Only the extracted figures (amount, direction, date, balance and a short description) are saved to the user's Money Plan account. If an alert can't be read, its sender, subject and an excerpt of up to 300 characters are kept (at most 50) so the user can add it by hand; no other email content is stored. The app never sends, modifies or deletes email. A narrower scope does not work: gmail.metadata cannot read the message body that contains the amount, and the alerts arrive from banks, so the app cannot create them through a narrower API. The user can disconnect Gmail in the app at any time.
 
 **openid, userinfo.email, userinfo.profile**
 
@@ -34,7 +34,7 @@ Google Auth Platform → **Audience** → Publishing status **Testing** → **Pu
 
 **How will the data be used?** (if asked)
 
-> Read-only, in the browser, to update the user's own balance and spending budget. Not used for advertising, not sold, not shared, not read by people, and not used to train AI models. Handled under the Google API Services User Data Policy, including the Limited Use requirements.
+> Read-only, in the browser, to update the user's own balance and spending budget. Not used for advertising, not sold, not shared (Cloudflare only hosts it), not read by people, not used to train AI models and not sent to any AI service. Handled under the Google API Services User Data Policy, including the Limited Use requirements.
 
 ## Demo video script (2–3 minutes, English, unlisted YouTube)
 
@@ -47,6 +47,36 @@ Record the screen in a normal browser window so the address bar shows.
 5. Open one of the bank emails in Gmail side by side and show that the amount in the app matches.
 6. Show **Disconnect Gmail**, and in the footer **Delete account**, to show the user's control.
 7. Say in a sentence or two: emails are read in the browser, only amounts and dates are saved, no email content reaches the server.
+
+## Reply to Google's checklist email
+
+Google's "[Action Needed] Your Google APIs Verification Request" email is a checklist, and the review stays paused until you reply in that thread. Send this from sajat@smsupports.com, the address it was sent to, **after** the privacy policy update is live on moneyplan.tech.
+
+> Hello Third Party Data Safety Team,
+>
+> Thank you. We have gone through the checklist for project 402502017642 (Money Plan, https://moneyplan.tech) and confirm the app meets it. Details:
+>
+> **Scopes.** openid, userinfo.email, userinfo.profile (sign-in) and gmail.readonly. They match the Data Access page exactly. gmail.readonly is the narrowest scope that works: the app reads the body of bank credit/debit alert emails to get the amount, and gmail.metadata cannot read message bodies. The app has no write, send, modify or delete scopes. All scopes are used by the live, production feature "Your money". Money Plan is not an integration platform.
+>
+> **Demo video (unlisted):** https://youtu.be/hWEVRlPvMUM. It shows the consent screen with all scopes, the Gmail import, the stored result, Disconnect Gmail and sign-out.
+>
+> **How to test.** No test credentials are needed; any Google account works. There is no phone verification and no payment.
+> 1. Open https://moneyplan.tech, choose a country (Bangladesh) and language, and accept the notice.
+> 2. Click "Sign in with Google" and allow the Gmail permission.
+> 3. Open "Your money" and enter a starting balance, e.g. 10000.
+> 4. From any address, send the signed-in Gmail account an email with subject "Account credited" and body "BDT 1,500.00 has been credited to your account. Available balance BDT 11,500.00."
+> 5. Back in "Your money", click "Check for new alerts". A +৳1,500 credit is added and the balance updates.
+> 6. "Disconnect Gmail" stops access. "Delete account" at the bottom of any page deletes everything.
+>
+> **Privacy policy:** https://moneyplan.tech/en/privacy. We updated it to state clearly what Google data is accessed and stored, how it is used, that it is shared only with our hosting provider (Cloudflare), how it is protected, and how long it is kept and how it is deleted. It includes the Limited Use statement.
+>
+> **Limited Use and AI.** Gmail data is used only to show the user their own balance and transactions. It is not used for advertising or lending, not sold or transferred to third parties, not read by people, and not used for, or sent to, any AI/ML model or service.
+>
+> **CASA.** We understand gmail.readonly is restricted and are ready to complete the CASA assessment when you send the next step.
+>
+> Regards,
+> Sajat, Money Plan
+> info@moneyplan.tech
 
 ## After submitting
 

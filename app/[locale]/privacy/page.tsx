@@ -1,6 +1,6 @@
 /**
  * /{locale}/privacy — server component, so the policy is in the static HTML (Google's OAuth consent
- * screen links to it). Covers on-device storage, what the server keeps, and Gmail's Limited Use.
+ * screen links to it). Covers what is stored, Gmail access and Limited Use, sharing, protection, retention and deletion.
  */
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -24,7 +24,10 @@ export default async function PrivacyPage({ params }: Params) {
   const sections = [
     { id: "device", heading: p.device.heading, body: [p.device.body] },
     { id: "server", heading: p.server.heading, body: [p.server.body] },
-    { id: "gmail", heading: p.gmail.heading, body: [p.gmail.body, p.gmail.token, p.gmail.limitedUse, p.gmail.revoke] },
+    { id: "gmail", heading: p.gmail.heading, body: [p.gmail.body, p.gmail.stored, p.gmail.token, p.gmail.limitedUse, p.gmail.revoke] },
+    { id: "transfer", heading: p.transfer.heading, body: [p.transfer.body] },
+    { id: "protection", heading: p.protection.heading, body: [p.protection.body] },
+    { id: "retention", heading: p.retention.heading, body: [p.retention.body] },
     { id: "contact", heading: p.contact.heading, body: [p.contact.body] },
   ];
   return (
@@ -43,7 +46,7 @@ export default async function PrivacyPage({ params }: Params) {
             {s.body.map((b, i) => (
               <p key={i} className="leading-relaxed text-text">
                 {s.id === "contact" ? (
-                  <a href="https://github.com/sm-supports/taka-plan/issues" className="text-brand-700 underline">
+                  <a href="mailto:info@moneyplan.tech" className="text-brand-700 underline">
                     {b}
                   </a>
                 ) : (
