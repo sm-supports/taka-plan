@@ -51,6 +51,34 @@ describe("parseBankAlert", () => {
     expect(r?.currency).toBeUndefined();
   });
 
+  it("reads a City Bank style card transaction with no debit word", () => {
+    const r = parseBankAlert(
+      mail(
+        "BDT 14,455.50 Transaction from Your CARD Ending in **6109",
+        "Transaction Alert\nYou made a BDT 14,455.50 Transaction\nCard 410520XXXXXX6109 VISA Debit Card\nDate 06-DEC-2026 08:51 AM\nMerchant ACME* ONLINE SUB\nAmount BDT 14,455.50",
+        "noreply@citybankplc.com",
+      ),
+    );
+    expect(r).toMatchObject({ direction: "debit", amount: 14455.5, currency: "BDT", accountTail: "6109", confidence: "high" });
+    expect(r?.counterparty).toBe("ACME* ONLINE SUB");
+  });
+
+  it("reads a City Bank style deposit alert", () => {
+    const r = parseBankAlert(
+      mail(
+        "BDT 1,557.84 Deposited to A/C 21032*****001",
+        "Deposit Alert\nYou received BDT 1,557.84 as Deposit\nAccount 21032*****001 GENERAL SAVINGS A/C\nAmount BDT 1,557.84\nAvailable Balance BDT 53,874.31",
+        "noreply@citybankplc.com",
+      ),
+    );
+    expect(r).toMatchObject({ direction: "credit", amount: 1557.84, balanceAfter: 53874.31 });
+  });
+
+  it("does not read a card refund as spending", () => {
+    const r = parseBankAlert(mail("Card refund", "Refund of BDT 900.00 from Merchant SHOP BD to your card ending 6109."));
+    expect(r?.direction).toBe("credit");
+  });
+
   it("ignores OTP, promotions and statements", () => {
     expect(parseBankAlert(mail("Your OTP", "OTP for transaction of BDT 1,000 is 123456. Do not share."))).toBeNull();
     expect(parseBankAlert(mail("Pre-approved loan", "Get BDT 5,00,000 credited today! Apply now."))).toBeNull();

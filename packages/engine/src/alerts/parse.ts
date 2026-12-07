@@ -115,9 +115,9 @@ function findAmounts(text: string): FoundAmount[] {
 
 const CREDIT_STRONG = /\b(?:credited|deposited|received|refunded|refund of|reversal|cash deposit|has been added|salary)\b/i;
 const DEBIT_STRONG =
-  /\b(?:debited|withdrawn|withdrawal|purchase|purchased|spent|paid|payment of|payment to|sent|transferred to|transfer to|charged|deducted|pos\b|atm\b|bill pay)/i;
+  /\b(?:debited|withdrawn|withdrawal|purchase|purchased|spent|paid|payment of|payment to|sent|transferred to|transfer to|charged|deducted|pos\b|atm\b|bill pay|you made an? \S+ ?[\d,.]+ (?:transaction|purchase|payment)|(?:transaction|purchase) (?:from|on|using|with|at) your (?:\w+ )?card|card transaction)/i;
 const CREDIT_WEAK = /\b(?:cr|credit|deposit)\b/i;
-const DEBIT_WEAK = /\b(?:dr|debit|payment|transfer)\b/i;
+const DEBIT_WEAK = /\b(?:dr|debit|payment|transfer|merchant)\b/i;
 
 /** Mail we must never read as money moving. */
 const NOT_A_TRANSACTION =
@@ -154,7 +154,7 @@ function accountTail(text: string): string | undefined {
 function counterparty(text: string, dir: AlertDirection): string | undefined {
   const re =
     dir === "debit"
-      ? /\b(?:at|to|towards|merchant[:\s])\s+([A-Z0-9][\w&'.\- ]{1,40}?)(?=\s+(?:on|at|via|ref|from|using|with|avl|available|for)\b|[.,;\n]|$)/
+      ? /\b(?:(?:at|to|towards)\s+|[Mm]erchant\s*[:\-]?\s*)([A-Z0-9][\w&'.*\- ]{1,40}?)(?=\s+(?:on|at|via|ref|from|using|with|avl|available|for)\b|[.,;\n]|$)/
       : /\b(?:from|by|sender[:\s])\s+([A-Z0-9][\w&'.\- ]{1,40}?)(?=\s+(?:on|at|via|ref|to|into|avl|available|for)\b|[.,;\n]|$)/;
   const m = re.exec(text);
   const name = m?.[1]?.trim();
