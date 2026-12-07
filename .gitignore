@@ -16,6 +16,7 @@ test-results/
 /public/data/
 
 !.env.example
-client_secret*.json
 # Google OAuth client secrets (never needed by the site)
 client_secret*.json
+# Demo video, thumbnail and screen recordings for Google verification
+/demo-video/
