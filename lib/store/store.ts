@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 import { create } from "zustand";
 import { persist, type PersistStorage, type StateStorage, type StorageValue } from "zustand/middleware";
 import { upsertDraft } from "./drafts";
-import { EMPTY_ANSWERS, INITIAL_DATA, type DraftAnswers, type OnboardingState, type TakaData, type TakaState } from "./types";
+import { EMPTY_ANSWERS, INITIAL_DATA, type DraftAnswers, type OnboardingState, type TakaData, type TakaState, type Transaction } from "./types";
 import { sanitizeData } from "./validate";
 
 /** localStorage key of the store. It keeps its v1 name so existing users' answers are found and migrated in place. */
@@ -116,8 +116,8 @@ function patchById<T extends { id: string }>(list: T[], id: string, patch: Parti
 
 /** Strip the action functions so only data is persisted. Every TakaData field must be listed here. */
 export function partialize(s: TakaData): TakaData {
-  const { schemaVersion, country, locale, onboarding, profile, m1, m2, m3, m4, m5, m6, m7, drafts } = s;
-  return { schemaVersion, country, locale, onboarding, profile, m1, m2, m3, m4, m5, m6, m7, drafts };
+  const { schemaVersion, country, locale, onboarding, profile, m1, m2, m3, m4, m5, m6, m7, drafts, ledger, budget } = s;
+  return { schemaVersion, country, locale, onboarding, profile, m1, m2, m3, m4, m5, m6, m7, drafts, ledger, budget };
 }
 
 /** The current answers, as a draft would keep them. */
@@ -159,8 +159,64 @@ function afterRehydrate(_state: unknown, error: unknown): void {
 
 export const useTakaStore = create<TakaState>()(
   persist(
-    (set) => ({
+    (set, get) => ({
       ...INITIAL_DATA,
+      setLedgerStart: (openingBalance, openingDate) => set((s) => ({ ledger: { ...s.ledger, openingBalance, openingDate } })),
+      addTransactions: (txns) => {
+        const s = get();
+        const known = new Set<string>([...s.ledger.gmail.ignored, ...s.ledger.transactions.flatMap((t) => (t.gmailId ? [t.gmailId] : []))]);
+        const fresh: Transaction[] = [];
+        for (const t of txns) {
+          if (t.gmailId) {
+            if (known.has(t.gmailId)) continue;
+            known.add(t.gmailId);
+          }
+          fresh.push(t);
+        }
+        if (fresh.length === 0) return 0;
+        const imported = new Set(fresh.flatMap((t) => (t.gmailId ? [t.gmailId] : [])));
+        set({
+          ledger: {
+            ...s.ledger,
+            transactions: [...s.ledger.transactions, ...fresh],
+            gmail: { ...s.ledger.gmail, unreadable: s.ledger.gmail.unreadable.filter((u) => !imported.has(u.gmailId)) },
+          },
+        });
+        return fresh.length;
+      },
+      updateTransaction: (id, patch) =>
+        set((s) => ({ ledger: { ...s.ledger, transactions: patchById<Transaction>(s.ledger.transactions, id, patch) } })),
+      removeTransaction: (id) =>
+        set((s) => {
+          const t = s.ledger.transactions.find((x) => x.id === id);
+          const ignored = t?.gmailId ? [...new Set([...s.ledger.gmail.ignored, t.gmailId])] : s.ledger.gmail.ignored;
+          return { ledger: { ...s.ledger, transactions: s.ledger.transactions.filter((x) => x.id !== id), gmail: { ...s.ledger.gmail, ignored } } };
+        }),
+      setGmail: (patch) => set((s) => ({ ledger: { ...s.ledger, gmail: { ...s.ledger.gmail, ...patch } } })),
+      addUnreadable: (list) =>
+        set((s) => {
+          const skip = new Set([...s.ledger.gmail.ignored, ...s.ledger.transactions.flatMap((t) => (t.gmailId ? [t.gmailId] : []))]);
+          const byId = new Map(s.ledger.gmail.unreadable.map((u) => [u.gmailId, u]));
+          for (const u of list) if (!skip.has(u.gmailId)) byId.set(u.gmailId, u);
+          const unreadable = [...byId.values()].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 50);
+          return { ledger: { ...s.ledger, gmail: { ...s.ledger.gmail, unreadable } } };
+        }),
+      dismissUnreadable: (gmailId) =>
+        set((s) => ({
+          ledger: {
+            ...s.ledger,
+            gmail: {
+              ...s.ledger.gmail,
+              unreadable: s.ledger.gmail.unreadable.filter((u) => u.gmailId !== gmailId),
+              ignored: [...new Set([...s.ledger.gmail.ignored, gmailId])],
+            },
+          },
+        })),
+      disconnectGmail: () =>
+        set((s) => ({ ledger: { ...s.ledger, gmail: { ...s.ledger.gmail, email: undefined, lastSyncAt: undefined, unreadable: [] } } })),
+      setBudget: (patch) => set((s) => ({ budget: { ...s.budget, ...patch } })),
+      addSpend: (sp) => set((s) => ({ budget: { ...s.budget, spends: [...s.budget.spends, sp] } })),
+      removeSpend: (id) => set((s) => ({ budget: { ...s.budget, spends: s.budget.spends.filter((x) => x.id !== id) } })),
       setLocale: (locale) => set({ locale }),
       setProfile: (patch) => set((s) => ({ profile: { ...s.profile, ...patch } })),
       setOnboardingStep: (step) => set((s) => ({ onboarding: { ...s.onboarding, step } })),

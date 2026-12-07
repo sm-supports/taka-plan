@@ -1,12 +1,12 @@
 // Pure selectors turning store data into engine inputs. No React, no I/O.
 import { hasOverrideAnswers, type M1Input, type M2Input, type M3Input, type M4Input, type M5Input, type M6Overrides, type M7Input, type Profile } from "@taka/engine";
-import type { TakaData } from "./types";
+import type { PlanData } from "./types";
 
 /** Rough default savings target (20% of take-home) when the M4 result is not yet known. */
 const ROUGH_SAVINGS_SHARE = 0.2;
 
 /** True when the user has listed at least one loan or card, whatever onboarding said. */
-export function selectHasDebtItems(s: TakaData): boolean {
+export function selectHasDebtItems(s: PlanData): boolean {
   return s.m3.loans.length > 0 || s.m3.cards.length > 0;
 }
 
@@ -15,7 +15,7 @@ export function selectHasDebtItems(s: TakaData): boolean {
  * `hasDebt` is true as soon as a loan or card exists, so a "no debt" onboarding answer never hides
  * debt the user added later in M3 (the engine only runs M3 when the profile says hasDebt).
  */
-export function selectProfile(s: TakaData): Profile | null {
+export function selectProfile(s: PlanData): Profile | null {
   const { age, incomeType, takeHome, essentials, dependents } = s.profile;
   const hasDebt = s.profile.hasDebt === undefined ? undefined : s.profile.hasDebt || selectHasDebtItems(s);
   if (typeof age !== "number" || !Number.isFinite(age)) return null;
@@ -27,7 +27,7 @@ export function selectProfile(s: TakaData): Profile | null {
   return { age, incomeType, takeHome, essentials, dependents, hasDebt };
 }
 
-export function selectOnboardingDone(s: TakaData): boolean {
+export function selectOnboardingDone(s: PlanData): boolean {
   return s.onboarding.completed;
 }
 
@@ -53,7 +53,7 @@ function answered<T extends object>(slice: T): Partial<T> | undefined {
 }
 
 /** Builds the PlanInput module sections from profile + per-module state, filling PRD defaults. */
-export function selectPlanOverrides(s: TakaData): PlanOverrides {
+export function selectPlanOverrides(s: PlanData): PlanOverrides {
   const p = s.profile;
   const dependents = p.dependents ?? [];
   const takeHome = p.takeHome ?? 0;

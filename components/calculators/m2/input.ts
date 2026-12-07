@@ -5,7 +5,7 @@
  */
 import { hasOverrideAnswers, profileToPlanInput, type CoverPerson, type Dependent, type ExistingPolicy, type M1Input, type M2Input } from "@taka/engine";
 import { selectPlanOverrides, selectProfile } from "@/lib/store/selectors";
-import type { M2State, TakaData } from "@/lib/store/types";
+import type { M2State, PlanData } from "@/lib/store/types";
 
 /** UI bounds. */
 export const COVER_TO_AGE_MIN = 50;
@@ -42,7 +42,7 @@ export function hasM2Answers(m2: M2State): boolean {
  * onboarding profile is incomplete. While the m2 slice is still empty (first questions), the
  * engine's defaults stand in so a result can show; nothing is written.
  */
-export function buildM2Input(data: TakaData): M2Input | null {
+export function buildM2Input(data: PlanData): M2Input | null {
   const profile = selectProfile(data);
   if (!profile) return null;
   const overrides = selectPlanOverrides(data);

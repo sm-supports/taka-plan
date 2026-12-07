@@ -6,7 +6,7 @@ import { computePlan, profileToPlanInput, type EngineError, type ISODate, type M
 import { useCountryRates } from "../country/useCountry";
 import { selectPlanOverrides, selectProfile } from "./selectors";
 import { useTakaStore } from "./store";
-import type { TakaData } from "./types";
+import type { PlanData, TakaData } from "./types";
 
 export interface UsePlanResult {
   plan: Plan | null;
@@ -15,7 +15,7 @@ export interface UsePlanResult {
 }
 
 /** Every persisted slice (same list as partialize in store.ts), so any answer change recomputes the plan. */
-function pickData(s: TakaData): TakaData {
+function pickData(s: TakaData): PlanData {
   const { schemaVersion, country, locale, onboarding, profile, m1, m2, m3, m4, m5, m6, m7, drafts } = s;
   return { schemaVersion, country, locale, onboarding, profile, m1, m2, m3, m4, m5, m6, m7, drafts };
 }

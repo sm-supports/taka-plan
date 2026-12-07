@@ -7,7 +7,24 @@
 import type { BucketAmounts, Card, CoverPerson, Dependent, ExistingPolicy, Goal, IncomeType, Loan, LoanType, M7IncomeSources, M7Mode, Profile, RetireeType, RiskProfile, Sex } from "@taka/engine";
 import { isLocale } from "../i18n/config";
 import { capDrafts, dedupeDrafts, hashAnswers } from "./drafts";
-import { INITIAL_DATA, type Draft, type DraftAnswers, type M1Overrides, type M2State, type M3State, type M4State, type M6State, type M7State, type OnboardingState, type TakaData } from "./types";
+import {
+  INITIAL_DATA,
+  type BudgetState,
+  type Draft,
+  type DraftAnswers,
+  type LedgerState,
+  type M1Overrides,
+  type M2State,
+  type M3State,
+  type M4State,
+  type M6State,
+  type M7State,
+  type OnboardingState,
+  type SpendEntry,
+  type TakaData,
+  type Transaction,
+  type UnreadableAlert,
+} from "./types";
 
 type Rule = "num" | "bool" | "str" | { oneOf: readonly string[] } | { list: Rule } | { obj: Schema };
 type Schema = Readonly<Record<string, Rule>>;
@@ -193,6 +210,99 @@ export function sanitizeDrafts(v: unknown): Draft[] {
   return capDrafts(dedupeDrafts(out));
 }
 
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const day = (x: unknown): string | undefined => (typeof x === "string" && DAY.test(x) ? x : undefined);
+const text = (x: unknown, max: number): string | undefined => (typeof x === "string" ? x.slice(0, max) : undefined);
+const money = (x: unknown): number | undefined => (typeof x === "number" && Number.isFinite(x) ? x : undefined);
+const strings = (x: unknown, max: number): string[] =>
+  Array.isArray(x) ? [...new Set(x.filter((s): s is string => typeof s === "string" && s.length > 0).map((s) => s.slice(0, 200)))].slice(-max) : [];
+
+function transaction(x: unknown): Transaction | undefined {
+  if (!isPlainObject(x)) return undefined;
+  const id = text(x.id, 100);
+  const date = day(x.date);
+  const amount = money(x.amount);
+  const direction = x.direction === "credit" || x.direction === "debit" ? x.direction : undefined;
+  if (!id || !date || amount === undefined || amount < 0 || !direction) return undefined;
+  const source = x.source === "gmail" || x.source === "adjust" ? x.source : "manual";
+  const t: Transaction = {
+    id,
+    date,
+    direction,
+    amount,
+    description: text(x.description, 200) ?? "",
+    source,
+    countsAsSpending: direction === "debit" && x.countsAsSpending !== false,
+  };
+  const gmailId = text(x.gmailId, 100);
+  if (gmailId) t.gmailId = gmailId;
+  const bal = money(x.bankBalanceAfter);
+  if (bal !== undefined) t.bankBalanceAfter = bal;
+  const tail = text(x.accountTail, 8);
+  if (tail) t.accountTail = tail;
+  const cur = text(x.currency, 8);
+  if (cur) t.currency = cur;
+  return t;
+}
+
+function unreadable(x: unknown): UnreadableAlert | undefined {
+  if (!isPlainObject(x)) return undefined;
+  const gmailId = text(x.gmailId, 100);
+  const date = day(x.date);
+  if (!gmailId || !date) return undefined;
+  return { gmailId, date, from: text(x.from, 200) ?? "", subject: text(x.subject, 200) ?? "", snippet: text(x.snippet, 300) ?? "" };
+}
+
+const defined = <T,>(xs: (T | undefined)[]): T[] => xs.filter((x): x is T => x !== undefined);
+
+/** The money tracker, checked: bad transactions are dropped, a transaction id appears once. */
+export function sanitizeLedger(v: unknown): LedgerState {
+  const p = isPlainObject(v) ? v : {};
+  const g = isPlainObject(p.gmail) ? p.gmail : {};
+  const seen = new Set<string>();
+  const transactions = defined((Array.isArray(p.transactions) ? p.transactions : []).map(transaction)).filter((t) =>
+    seen.has(t.id) ? false : (seen.add(t.id), true),
+  );
+  const ledger: LedgerState = {
+    transactions,
+    gmail: {
+      extraSenders: strings(g.extraSenders, 50),
+      unreadable: defined((Array.isArray(g.unreadable) ? g.unreadable : []).map(unreadable)).slice(0, 50),
+      ignored: strings(g.ignored, 2000),
+    },
+  };
+  const opening = money(p.openingBalance);
+  const openingDate = day(p.openingDate);
+  if (opening !== undefined && openingDate) {
+    ledger.openingBalance = opening;
+    ledger.openingDate = openingDate;
+  }
+  const email = text(g.email, 200);
+  if (email) ledger.gmail.email = email;
+  if (typeof g.lastSyncAt === "string" && ISO.test(g.lastSyncAt)) ledger.gmail.lastSyncAt = g.lastSyncAt;
+  return ledger;
+}
+
+/** The spending planner, checked. */
+export function sanitizeBudget(v: unknown): BudgetState {
+  const p = isPlainObject(v) ? v : {};
+  const spends: SpendEntry[] = [];
+  for (const x of Array.isArray(p.spends) ? p.spends : []) {
+    if (!isPlainObject(x)) continue;
+    const id = text(x.id, 100);
+    const date = day(x.date);
+    const amount = money(x.amount);
+    if (!id || !date || amount === undefined || amount < 0) continue;
+    const note = text(x.note, 120);
+    spends.push({ id, date, amount, ...(note ? { note } : {}) });
+  }
+  const out: BudgetState = { spends };
+  const monthly = money(p.monthlyAmount);
+  if (monthly !== undefined && monthly >= 0) out.monthlyAmount = monthly;
+  if (p.period === "calendar" || p.period === "payday") out.period = p.period;
+  return out;
+}
+
 /** Whole persisted state, checked field by field. Anything unusable falls back to INITIAL_DATA's value. */
 export function sanitizeData(v: unknown): TakaData {
   const p = isPlainObject(v) ? v : {};
@@ -202,5 +312,7 @@ export function sanitizeData(v: unknown): TakaData {
     ...answers,
     onboarding: onboarding(p.onboarding),
     drafts: sanitizeDrafts(p.drafts),
+    ledger: sanitizeLedger(p.ledger),
+    budget: sanitizeBudget(p.budget),
   };
 }

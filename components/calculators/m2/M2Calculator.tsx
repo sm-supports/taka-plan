@@ -15,7 +15,7 @@ import { ErrorCard } from "@/components/ui/ErrorCard";
 import { useCountryRates } from "@/lib/country/useCountry";
 import { useT } from "@/lib/i18n/useT";
 import { useTakaStore } from "@/lib/store/store";
-import type { TakaData } from "@/lib/store/types";
+import type { PlanData, TakaData } from "@/lib/store/types";
 import { calcErrorKey, type CalcErrorKey } from "../shared/engineError";
 import { DemoBanner, Section } from "../shared/Figures";
 import { useDemoMode, useToday } from "../shared/hooks";
@@ -28,7 +28,7 @@ import { M2Results } from "./M2Results";
 import { PolicyChecker } from "./PolicyChecker";
 
 /** The persisted slices buildM2Input reads (stable references until they change). */
-function pickData(s: TakaData): TakaData {
+function pickData(s: TakaData): PlanData {
   const { schemaVersion, country, locale, onboarding, profile, m1, m2, m3, m4, m5, m6, m7, drafts } = s;
   return { schemaVersion, country, locale, onboarding, profile, m1, m2, m3, m4, m5, m6, m7, drafts };
 }

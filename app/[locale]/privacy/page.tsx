@@ -1,0 +1,59 @@
+/**
+ * /{locale}/privacy — server component, so the policy is in the static HTML (Google's OAuth consent
+ * screen links to it). Covers on-device storage, what the server keeps, and Gmail's Limited Use.
+ */
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { Card } from "@/components/ui/Card";
+import { isLocale } from "@/lib/i18n/config";
+import { getDictionary } from "@/lib/i18n/server";
+
+type Params = { params: Promise<{ locale: string }> };
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isLocale(locale)) return {};
+  const dict = await getDictionary(locale);
+  return { title: `${dict.privacy.title} · Taka Plan` };
+}
+
+export default async function PrivacyPage({ params }: Params) {
+  const { locale } = await params;
+  if (!isLocale(locale)) notFound();
+  const p = (await getDictionary(locale)).privacy;
+  const sections = [
+    { id: "device", heading: p.device.heading, body: [p.device.body] },
+    { id: "server", heading: p.server.heading, body: [p.server.body] },
+    { id: "gmail", heading: p.gmail.heading, body: [p.gmail.body, p.gmail.token, p.gmail.limitedUse, p.gmail.revoke] },
+    { id: "contact", heading: p.contact.heading, body: [p.contact.body] },
+  ];
+  return (
+    <article className="flex flex-col gap-6">
+      <header>
+        <h1 className="text-2xl font-bold text-text">{p.title}</h1>
+        <p className="mt-1 text-sm text-text-muted">{p.updated}</p>
+        <p className="mt-2 text-base text-text-muted">{p.intro}</p>
+      </header>
+      {sections.map((s) => (
+        <section key={s.id} aria-labelledby={`privacy-${s.id}`}>
+          <h2 id={`privacy-${s.id}`} className="text-lg font-semibold text-text">
+            {s.heading}
+          </h2>
+          <Card className="mt-2 flex flex-col gap-3">
+            {s.body.map((b, i) => (
+              <p key={i} className="leading-relaxed text-text">
+                {s.id === "contact" ? (
+                  <a href="https://github.com/sm-supports/taka-plan/issues" className="text-brand-700 underline">
+                    {b}
+                  </a>
+                ) : (
+                  b
+                )}
+              </p>
+            ))}
+          </Card>
+        </section>
+      ))}
+    </article>
+  );
+}

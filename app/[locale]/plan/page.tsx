@@ -20,6 +20,7 @@ import type { EngineError, Plan } from "@taka/engine";
 import { DraftsList } from "@/components/drafts/DraftsList";
 import { StartOverButton } from "@/components/drafts/StartOverButton";
 import { BucketList } from "@/components/plan/BucketList";
+import { EverydayMoney } from "@/components/plan/EverydayMoney";
 import { MoreSections } from "@/components/plan/MoreSections";
 import { PlanHeadline } from "@/components/plan/PlanHeadline";
 import { PlanSummary } from "@/components/plan/PlanSummary";
@@ -135,6 +136,7 @@ function PlanBody({ plan, error, demo }: PlanBodyProps) {
           <PlanHeadline plan={plan} whyOpen={why === HEADLINE_WHY} onWhyOpenChange={(open) => onWhyChange(open ? HEADLINE_WHY : null)} />
           <BucketList plan={plan} why={why} onWhyChange={onWhyChange} />
           <PlanSummary plan={plan} />
+          {!demo && <EverydayMoney />}
           {!demo && <MoreSections plan={plan} />}
           {/* Start from the beginning: only under a plan that rendered, never on the sample plan. */}
           {!demo && <StartOverButton />}

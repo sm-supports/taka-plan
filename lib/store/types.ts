@@ -91,6 +91,75 @@ export interface M7State {
   otherMonthlyIncome?: Money;
 }
 
+/* ---- Money tracker (bank alerts from Gmail) and daily spending planner ---- */
+
+/** "YYYY-MM-DD". */
+export type DayString = string;
+
+export type TxnDirection = "credit" | "debit";
+
+/** One money movement: read from a bank alert email, typed in, or a correction to match the bank. */
+export interface Transaction {
+  id: string;
+  date: DayString;
+  direction: TxnDirection;
+  amount: Money;
+  description: string;
+  source: "gmail" | "manual" | "adjust";
+  /** Gmail message id, so a sync never adds the same email twice. */
+  gmailId?: string;
+  /** Debits only: counts toward the daily spending planner. */
+  countsAsSpending: boolean;
+  /** The bank's own balance after this transaction, when the alert said it. */
+  bankBalanceAfter?: Money;
+  accountTail?: string;
+  currency?: string;
+}
+
+/** A bank-looking email that could not be read, kept so the user can enter it by hand or dismiss it. */
+export interface UnreadableAlert {
+  gmailId: string;
+  date: DayString;
+  from: string;
+  subject: string;
+  snippet: string;
+}
+
+export interface GmailState {
+  /** Signed-in Gmail address; undefined = not connected. */
+  email?: string;
+  /** ISO timestamp of the last finished sync. */
+  lastSyncAt?: string;
+  /** Extra sender addresses or domains the user added. */
+  extraSenders: string[];
+  unreadable: UnreadableAlert[];
+  /** Gmail ids the user deleted or dismissed: never imported again. */
+  ignored: string[];
+}
+
+export interface LedgerState {
+  /** Money on hand on `openingDate`; undefined until the user sets it. */
+  openingBalance?: Money;
+  openingDate?: DayString;
+  transactions: Transaction[];
+  gmail: GmailState;
+}
+
+/** Spending typed into the planner (Gmail debits are added from the ledger). */
+export interface SpendEntry {
+  id: string;
+  date: DayString;
+  amount: Money;
+  note?: string;
+}
+
+export interface BudgetState {
+  monthlyAmount?: Money;
+  /** "payday": payday-to-payday using M4's payday; default calendar month. */
+  period?: "calendar" | "payday";
+  spends: SpendEntry[];
+}
+
 /** Everything the user answered: what a draft keeps. */
 export interface DraftAnswers {
   country: CountryCode;
@@ -134,9 +203,30 @@ export interface TakaData {
   m6: M6State;
   m7: M7State;
   drafts: Draft[];
+  /** Real records, not plan answers: startOver, switchCountry and drafts leave them alone. */
+  ledger: LedgerState;
+  budget: BudgetState;
 }
 
+/** The plan's inputs: everything persisted except the money tracker and spending planner. */
+export type PlanData = Omit<TakaData, "ledger" | "budget">;
+
 export interface TakaActions {
+  setLedgerStart(openingBalance: Money, openingDate: DayString): void;
+  /** Adds transactions; one with a gmailId already present or ignored is skipped. Returns how many were added. */
+  addTransactions(txns: Transaction[]): number;
+  updateTransaction(id: string, patch: Partial<Omit<Transaction, "id">>): void;
+  /** Removes it; a Gmail one is remembered as ignored so the next sync does not bring it back. */
+  removeTransaction(id: string): void;
+  setGmail(patch: Partial<GmailState>): void;
+  /** Adds unreadable alerts (deduplicated by gmailId, newest 50 kept). */
+  addUnreadable(list: UnreadableAlert[]): void;
+  dismissUnreadable(gmailId: string): void;
+  /** Forget the Gmail connection; transactions already imported stay. */
+  disconnectGmail(): void;
+  setBudget(patch: Partial<Omit<BudgetState, "spends">>): void;
+  addSpend(s: SpendEntry): void;
+  removeSpend(id: string): void;
   setLocale(l: Locale): void;
   setProfile(patch: Partial<Profile>): void;
   setOnboardingStep(step: OnboardingState["step"]): void;
@@ -192,6 +282,8 @@ export const INITIAL_DATA: TakaData = {
   m6: {},
   m7: {},
   drafts: [],
+  ledger: { transactions: [], gmail: { extraSenders: [], unreadable: [], ignored: [] } },
+  budget: { spends: [] },
 };
 
 /** The answer slices with nothing filled in (used by startOver). */

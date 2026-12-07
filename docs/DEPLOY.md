@@ -29,6 +29,7 @@ Why static export plus Functions rather than the whole vinext server on Pages: t
 | D1 binding (preview) | none: previews serve the bundled seed and the admin stays locked |
 | Secret (production) | `ADMIN_PASSWORD`, at least 12 characters (shorter is refused off localhost) |
 | Secret (production, optional) | `SESSION_SECRET`, at least 32 characters (shorter is ignored) |
+| Environment variable (build, optional) | `NEXT_PUBLIC_GOOGLE_CLIENT_ID` = the Google OAuth web client id for Gmail sign-in (public, not a secret). Unset: the money page says Gmail isn't set up and manual entry still works |
 
 Pages installs dependencies with `npm ci` before the build command. Functions in `functions/` are compiled by the Pages build automatically.
 
@@ -40,6 +41,13 @@ Pages installs dependencies with `npm ci` before the build command. Functions in
 4. **Admin password.** Dashboard → Workers & Pages → `taka-plan` → Settings → Variables and Secrets → Production → Add → type **Secret**, name `ADMIN_PASSWORD`. Then **retry the latest production deployment** (Deployments → … → Retry, or `npx cf@1.0.0-beta.26 pages deployments retry <deployment-id> --project-name taka-plan`), because a Pages deployment only sees variables that existed when it was built. Set on 31 Oct 2026. Until then every admin sign-in is refused, by design.
    - The password must be **at least 12 characters**. A shorter one (or the `change-me` placeholder from `.dev.vars.example`) counts as not configured anywhere but `localhost`: sign-in answers 503 `ADMIN_DISABLED` with the reason, sessions already open stop working, and `GET /api/health` reports `"admin":"too-short"` (or `"placeholder"`, `"not-set"`). If the current secret is shorter, replace it and retry the deployment.
 5. **Session key (optional, recommended).** Add a second secret `SESSION_SECRET` the same way, at least 32 random characters (`openssl rand -hex 32`), then retry the deployment. With it the session cookie is signed with this key rather than one derived from the password, so a stolen cookie reveals nothing about the password. Changing `SESSION_SECRET` signs every admin out; changing only the password then does not (rotate both if the password leaked). A value under 32 characters is ignored.
+
+6. **Gmail sign-in (optional).** The money tracker (`/{locale}/money`) reads bank alert emails in the browser with Google Identity Services; nothing goes through our server. To turn it on:
+   1. In Google Cloud Console, create a project and enable the **Gmail API**.
+   2. **OAuth consent screen**: External, app name Taka Plan, home page `https://taka-plan.pages.dev`, privacy policy `https://taka-plan.pages.dev/en/privacy`, scopes `.../auth/gmail.readonly` and `email`. Leave it in **Testing** and add up to 100 test users' Gmail addresses.
+   3. **Credentials → Create OAuth client ID → Web application**, Authorised JavaScript origins `https://taka-plan.pages.dev` and `http://localhost:8788` (no redirect URIs: the token flow uses a popup).
+   4. Put the client id in the Pages build variable `NEXT_PUBLIC_GOOGLE_CLIENT_ID` (production and preview) and in `.env.local` for local builds, then retry the deployment: the id is baked in at build time.
+   5. Going public beyond 100 test users needs Google's verification of the restricted `gmail.readonly` scope: domain ownership, the privacy page, a demo video, and a yearly third-party security assessment (CASA). Until then, users outside the test list see Google's "unverified app" block.
 
 ## Day to day
 

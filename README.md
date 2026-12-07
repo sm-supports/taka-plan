@@ -55,9 +55,18 @@ Your plan follows a fixed order, because a retirement fund doesn't help if one h
 | 🌱 Grow | [Asset mix](https://taka-plan.pages.dev/en/m6) | How should I split long-term money between fixed income, equity and gold? |
 | 🌱 Grow | [Retirement & family](https://taka-plan.pages.dev/en/m7) | How much do I need to live on my own money, on my own terms, to 100? |
 
+## Everyday money
+
+Two tools for day-to-day money sit next to the plan.
+
+| Tool | What it does |
+| --- | --- |
+| 💳 [Your money](https://taka-plan.pages.dev/en/money) | Sign in with the Gmail where your bank sends alerts. Credits are added and debits are taken off your balance automatically, with a transaction log. The emails are read on your phone, read-only, and never reach our server. You can also add transactions yourself. |
+| 📅 [Daily spending](https://taka-plan.pages.dev/en/budget) | Set a month's budget and get a daily limit. Money you don't spend carries over to tomorrow; overspending comes out of the days ahead. Bank debits count automatically unless you switch them off. |
+
 ## What makes it different
 
-- **Your answers stay on your device.** All the maths runs in your browser. There are no accounts and no analytics, and your answers are never sent to a server.
+- **Your answers stay on your device.** All the maths runs in your browser. There are no accounts and no analytics, and your answers are never sent to a server. Gmail sign-in, if you use it, is read on your phone too.
 - **Every number explains itself.** Tap "Why this number?" to see the steps and the rates behind any result.
 - **It doesn't push products.** It never names a bank, fund or insurer. It tells you the type of product to look for.
 - **It shows what you actually keep.** Returns are shown after tax and after inflation, not just the headline rate.
