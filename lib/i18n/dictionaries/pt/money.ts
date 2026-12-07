@@ -37,7 +37,7 @@ export const money: Dictionary["money"] = {
 
   gmail: {
     title: "Alertas do banco pelo Gmail",
-    body: "Entre com o Gmail onde seu banco envia os alertas. Créditos são somados e débitos são descontados automaticamente. Seus e-mails são lidos só neste celular, apenas para leitura, e nunca são enviados ao nosso servidor.",
+    body: "Entre com o Gmail onde seu banco envia os alertas. Créditos são somados e débitos são descontados automaticamente. Seus e-mails são lidos neste celular, apenas para leitura; só os valores e as datas são salvos na sua conta.",
     connect: "Fazer login com o Google",
     connected: "Conectado: {email}",
     lastSync: "Última verificação: {time}",

@@ -29,7 +29,7 @@ Why static export plus Functions rather than the whole vinext server on Pages: t
 | D1 binding (preview) | none: previews serve the bundled seed and the admin stays locked |
 | Secret (production) | `ADMIN_PASSWORD`, at least 12 characters (shorter is refused off localhost) |
 | Secret (production, optional) | `SESSION_SECRET`, at least 32 characters (shorter is ignored) |
-| Environment variable (build, optional) | `NEXT_PUBLIC_GOOGLE_CLIENT_ID` = the Google OAuth web client id for Gmail sign-in (public, not a secret). Unset: the money page says Gmail isn't set up and manual entry still works |
+| Environment variable (optional) | `NEXT_PUBLIC_GOOGLE_CLIENT_ID` = the Google OAuth web client id (public, not a secret). Read by the build (the sign-in button) and by the Functions (checking Google tokens). Set: sign-in with Google is required and answers are saved to the account in D1. Unset, or no D1 (previews): no sign-in, answers stay on the device |
 
 Pages installs dependencies with `npm ci` before the build command. Functions in `functions/` are compiled by the Pages build automatically.
 
@@ -42,12 +42,7 @@ Pages installs dependencies with `npm ci` before the build command. Functions in
    - The password must be **at least 12 characters**. A shorter one (or the `change-me` placeholder from `.dev.vars.example`) counts as not configured anywhere but `localhost`: sign-in answers 503 `ADMIN_DISABLED` with the reason, sessions already open stop working, and `GET /api/health` reports `"admin":"too-short"` (or `"placeholder"`, `"not-set"`). If the current secret is shorter, replace it and retry the deployment.
 5. **Session key (optional, recommended).** Add a second secret `SESSION_SECRET` the same way, at least 32 random characters (`openssl rand -hex 32`), then retry the deployment. With it the session cookie is signed with this key rather than one derived from the password, so a stolen cookie reveals nothing about the password. Changing `SESSION_SECRET` signs every admin out; changing only the password then does not (rotate both if the password leaked). A value under 32 characters is ignored.
 
-6. **Gmail sign-in (optional).** The money tracker (`/{locale}/money`) reads bank alert emails in the browser with Google Identity Services; nothing goes through our server. To turn it on:
-   1. In Google Cloud Console, create a project and enable the **Gmail API**.
-   2. **OAuth consent screen**: External, app name Taka Plan, home page `https://taka-plan.pages.dev`, privacy policy `https://taka-plan.pages.dev/en/privacy`, scopes `.../auth/gmail.readonly` and `email`. Leave it in **Testing** and add up to 100 test users' Gmail addresses.
-   3. **Credentials → Create OAuth client ID → Web application**, Authorised JavaScript origins `https://taka-plan.pages.dev` and `http://localhost:8788` (no redirect URIs: the token flow uses a popup).
-   4. Put the client id in the Pages build variable `NEXT_PUBLIC_GOOGLE_CLIENT_ID` (production and preview) and in `.env.local` for local builds, then retry the deployment: the id is baked in at build time.
-   5. Going public beyond 100 test users needs Google's verification of the restricted `gmail.readonly` scope: domain ownership, the privacy page, a demo video, and a yearly third-party security assessment (CASA). Until then, users outside the test list see Google's "unverified app" block.
+6. **Google sign-in and accounts (optional).** See [GOOGLE_SETUP.md](GOOGLE_SETUP.md) for every step. In short: a Google Cloud project with the Gmail API, a consent screen in Testing with scopes `openid email profile gmail.readonly` and the test users, a Web OAuth client with the site's origins, `NEXT_PUBLIC_GOOGLE_CLIENT_ID` in Pages, `npm run db:migrate:remote` (migration `0008_accounts.sql`), then retry the deployment.
 
 ## Day to day
 
@@ -71,6 +66,17 @@ Every handler reads one country at most (Free plan: 10 ms CPU per Functions requ
 | `POST /api/admin/countries/:code/discard` | 204 | 2 |
 | `GET /api/admin/countries/:code/preview` | three sample plans, published vs draft (`withCountry` over the published rates), with `changedFields` and `changedMeta` | about 8 |
 
+Account endpoints (`server/api/auth`, `server/api/me`) use the `tp_user` cookie (HttpOnly, 30 days; only its SHA-256 is stored). Mutations need `Content-Type: application/json` and `X-Requested-With: taka-app`. Without D1 they answer 503 `ACCOUNTS_DISABLED`.
+
+| Endpoint | Answer |
+| --- | --- |
+| `GET /api/auth/session` | `{ user \| null, configured }`; `configured` is true only with a Google client id and D1 |
+| `POST /api/auth/google` | body `{ accessToken }` (a Google token from the browser) → `{ user, gmail }` and the cookie. Google's tokeninfo must name our client id and a verified email; 401 `BAD_TOKEN` / `NO_EMAIL`, 503 `GOOGLE_NOT_CONFIGURED`, 502 when Google can't be reached |
+| `POST /api/auth/logout` | 204, ends the session |
+| `GET /api/me/data` | `{ data, version, updatedAt }` (`data` null for a new account) |
+| `PUT /api/me/data` | body `{ data, baseVersion }` → `{ version, updatedAt }`; 409 with `current` when another device saved first; 413 over 1 MB |
+| `DELETE /api/me/account` | 204, deletes the user, sessions and data |
+
 There is no public `GET /api/countries` list (the client never used one); the list is admin-only at `GET /api/admin/countries`.
 
 ### Remote migrations
@@ -84,6 +90,7 @@ Production D1 has applied `0001` to `0006` (v2 went live on 3 Nov 2026). `npm ru
 | `0004_countries.sql` | `country_versions`, `country_fields`, `change_log.country` |
 | `0006_seed_countries.sql` | the country seed: published v1 for all 197 countries |
 | `0007_country_seed_fixes.sql` | corrections to that seed (dates) |
+| `0008_accounts.sql` | `users`, `user_sessions`, `user_data` for Google accounts |
 
 **Applied migrations are frozen**: wrangler never re-runs a file it has recorded, so editing one changes local and CI databases but not production. The generators enforce this for the country seed (`npm run countries:gen-seed` refuses to overwrite `0006`; `--force` is only for a database that has not applied it). To change a country's figures, publish a new version from `/admin/countries`; Bangladesh's figures are the rates table, edited under Rates, and its country page only takes the exchange rate and product names. To correct the v1 seed itself, edit `packages/engine/src/data/countries/<CC>.json` and add a numbered migration making the same change in D1; `test/country-seed.test.ts` fails until the JSON and all migrations agree.
 

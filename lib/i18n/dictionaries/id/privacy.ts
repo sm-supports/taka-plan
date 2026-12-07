@@ -4,25 +4,25 @@ import type { Dictionary } from "../../types";
 export const privacy: Dictionary["privacy"] = {
   title: "Privasi",
   updated: "Terakhir diperbarui: Desember 2026",
-  intro: "Taka Plan gratis dan tidak memakai akun pengguna. Halaman ini menjelaskan apa yang tetap di ponsel Anda, apa yang sampai ke server kami, dan cara kerja masuk dengan Gmail.",
+  intro: "Taka Plan gratis. Anda masuk dengan akun Google Anda. Halaman ini menjelaskan apa yang disimpan di akun Anda, untuk apa akses Gmail dipakai, dan cara menghapus semuanya.",
 
   device: {
-    heading: "Yang tetap di ponsel Anda",
-    body: "Jawaban, rencana, saldo, transaksi, dan anggaran belanja Anda disimpan di browser ini, hanya di perangkat ini. Menghapus data situs di browser akan menghapusnya. Kami tidak bisa melihat atau memulihkannya.",
+    heading: "Apa yang disimpan, dan di mana",
+    body: "Jawaban, rencana, saldo, transaksi, dan anggaran belanja Anda disimpan di browser ini dan di akun Taka Plan Anda, jadi muncul di setiap perangkat tempat Anda masuk. Akun Anda disimpan di server kami (Cloudflare), terhubung dengan nama, alamat email, dan foto akun Google Anda.",
   },
 
   server: {
-    heading: "Yang sampai ke server kami",
-    body: "Server kami hanya mengirim aplikasi, tabel suku bunga, dan data tiap negara. Server tidak menyimpan catatan apa pun tentang jawaban, uang, atau email Anda.",
+    heading: "Siapa yang bisa melihatnya",
+    body: "Hanya Anda, saat masuk dengan akun Google Anda. Kami tidak menjual data Anda, tidak menampilkan iklan, dan tidak membagikannya kepada siapa pun. Keluar akan menghapus data Anda dari perangkat itu; data tetap ada di akun Anda sampai Anda menghapus akun.",
   },
 
   gmail: {
-    heading: "Masuk dengan Gmail",
-    body: "Jika Anda memilih “Masuk dengan Google”, Google meminta izin Anda agar Taka Plan dapat membaca email Anda (hanya-baca). Ponsel Anda lalu meminta email notifikasi bank langsung ke Gmail, membaca jumlah, tanggal, dan apakah itu uang masuk atau keluar, lalu menambahkannya ke transaksi Anda di perangkat ini. Emailnya sendiri tidak disimpan, dan tidak ada yang dikirim ke server kami atau ke pihak lain.",
+    heading: "Akses Gmail",
+    body: "Saat Anda masuk, Google juga meminta izin Anda agar Taka Plan dapat membaca email Anda (hanya-baca). Anda bisa menghapus centangnya. Jika Anda mengizinkan, ponsel Anda meminta email notifikasi bank langsung ke Gmail dan membaca jumlah, tanggal, serta apakah itu uang masuk atau uang keluar. Hanya rincian transaksi itu yang ditambahkan ke akun Anda. Emailnya sendiri tidak pernah sampai ke server kami dan tidak disimpan.",
     token: "Kunci masuk Google disimpan di memori ponsel hanya selama aplikasi terbuka dan berlaku sekitar satu jam. Kami tidak pernah melihat kata sandi Google Anda.",
     limitedUse:
       "Penggunaan dan pengalihan informasi yang diterima Taka Plan dari Google API mematuhi Kebijakan Data Pengguna Layanan Google API (Google API Services User Data Policy), termasuk persyaratan Penggunaan Terbatas (Limited Use). Kami tidak memakai data Gmail Anda untuk iklan, tidak menjualnya, dan tidak ada orang yang membacanya.",
-    revoke: "Anda bisa memutuskan kapan saja lewat “Putuskan Gmail”, atau mencabut akses Taka Plan di Akun Google Anda, di Keamanan, Aplikasi pihak ketiga dengan akses akun.",
+    revoke: "Anda bisa memutuskan Gmail kapan saja lewat “Putuskan Gmail”, atau mencabut akses Taka Plan di Akun Google Anda, di Keamanan, Aplikasi pihak ketiga dengan akses akun. “Hapus akun” di bagian bawah setiap halaman menghapus akun Anda dan semua yang tersimpan di dalamnya.",
   },
 
   contact: {

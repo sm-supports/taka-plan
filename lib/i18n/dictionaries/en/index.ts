@@ -1,4 +1,5 @@
 import { about } from "./about";
+import { account } from "./account";
 import { budget } from "./budget";
 import { money } from "./money";
 import { privacy } from "./privacy";
@@ -18,4 +19,4 @@ import { plan } from "./plan";
 import { terms } from "./terms";
 
 /** English dictionary: the source of truth for the key shape (see lib/i18n/types.ts). */
-export const en = { common, onboarding, plan, m1, m2, m3, m4, m5, m6, m7, explain, terms, admin, errors, about, money, budget, privacy } as const;
+export const en = { common, onboarding, plan, m1, m2, m3, m4, m5, m6, m7, explain, terms, admin, errors, about, money, budget, privacy, account } as const;

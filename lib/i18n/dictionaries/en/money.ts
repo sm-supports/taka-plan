@@ -35,7 +35,7 @@ export const money = {
 
   gmail: {
     title: "Bank alerts from Gmail",
-    body: "Sign in with the Gmail where your bank sends its alerts. Credits are added and debits are taken off automatically. Your emails are read on this phone only, read-only, and are never sent to our server.",
+    body: "Sign in with the Gmail where your bank sends its alerts. Credits are added and debits are taken off automatically. Your emails are read on this phone, read-only; only the amounts and dates are saved to your account.",
     connect: "Sign in with Google",
     connected: "Connected: {email}",
     lastSync: "Last checked: {time}",

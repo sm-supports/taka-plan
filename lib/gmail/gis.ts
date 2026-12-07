@@ -89,35 +89,58 @@ export class GmailAuthError extends Error {
   }
 }
 
+/** Scopes asked at account sign-in: who you are, plus read-only Gmail for bank alerts (Google lets people untick it). */
+export const SIGN_IN_SCOPES = `openid email profile ${GMAIL_SCOPE}`;
+
+function tokenRequest(oauth2: GoogleOAuth2, clientId: string, scope: string, prompt: string, hint?: string): Promise<TokenResponse> {
+  return new Promise<TokenResponse>((resolve, reject) => {
+    const client = oauth2.initTokenClient({
+      client_id: clientId,
+      scope,
+      callback: (r) => (r.error || !r.access_token ? reject(new GmailAuthError("denied")) : resolve(r)),
+      error_callback: (e) => reject(new GmailAuthError(e?.type === "popup_failed_to_open" ? "popup" : "denied")),
+    });
+    client.requestAccessToken({ prompt, ...(hint ? { login_hint: hint } : {}) });
+  });
+}
+
+async function oauth(): Promise<{ oauth2: GoogleOAuth2; clientId: string }> {
+  const clientId = googleClientId();
+  if (!clientId) throw new GmailAuthError("not-configured");
+  try {
+    return { oauth2: await loadGis(), clientId };
+  } catch {
+    throw new GmailAuthError("load");
+  }
+}
+
+function remember(oauth2: GoogleOAuth2, r: TokenResponse): boolean {
+  const gmail = oauth2.hasGrantedAllScopes ? oauth2.hasGrantedAllScopes(r, GMAIL_SCOPE) : (r.scope ?? "").split(/\s+/).includes(GMAIL_SCOPE);
+  if (gmail) token = { value: r.access_token!, expiresAt: Date.now() + (r.expires_in ?? 3600) * 1000 };
+  return gmail;
+}
+
 /**
- * Get an access token. `interactive` shows Google's account chooser and consent (call from a tap);
- * otherwise a silent request for an account that already agreed. `hint` is the remembered address.
+ * Account sign-in (call from a tap): Google's window for name, email and Gmail. Returns the access
+ * token for the server to check, and whether Gmail was granted (then the same token serves Gmail).
+ */
+export async function signInWithGoogle(hint?: string): Promise<{ accessToken: string; gmail: boolean }> {
+  const { oauth2, clientId } = await oauth();
+  const r = await tokenRequest(oauth2, clientId, SIGN_IN_SCOPES, "select_account", hint);
+  return { accessToken: r.access_token!, gmail: remember(oauth2, r) };
+}
+
+/**
+ * A Gmail access token. `interactive` shows Google's window (call from a tap); otherwise a silent
+ * request for an account that already agreed. `hint` is the remembered address.
  */
 export async function requestToken(interactive: boolean, hint?: string): Promise<string> {
   const existing = currentToken();
   if (existing) return existing;
-  const clientId = googleClientId();
-  if (!clientId) throw new GmailAuthError("not-configured");
-  let oauth2: GoogleOAuth2;
-  try {
-    oauth2 = await loadGis();
-  } catch {
-    throw new GmailAuthError("load");
-  }
-  return new Promise<string>((resolve, reject) => {
-    const client = oauth2.initTokenClient({
-      client_id: clientId,
-      scope: SCOPES,
-      callback: (r) => {
-        if (r.error || !r.access_token) return reject(new GmailAuthError("denied"));
-        if (oauth2.hasGrantedAllScopes && !oauth2.hasGrantedAllScopes(r, GMAIL_SCOPE)) return reject(new GmailAuthError("scope"));
-        token = { value: r.access_token, expiresAt: Date.now() + (r.expires_in ?? 3600) * 1000 };
-        resolve(r.access_token);
-      },
-      error_callback: (e) => reject(new GmailAuthError(e?.type === "popup_failed_to_open" ? "popup" : "denied")),
-    });
-    client.requestAccessToken(interactive ? { prompt: "select_account consent", login_hint: hint } : { prompt: "", login_hint: hint });
-  });
+  const { oauth2, clientId } = await oauth();
+  const r = await tokenRequest(oauth2, clientId, SCOPES, interactive ? "consent" : "", hint);
+  if (!remember(oauth2, r)) throw new GmailAuthError("scope");
+  return r.access_token!;
 }
 
 /** Forget an expired or rejected token without touching the user's grant (the next request gets a fresh one). */

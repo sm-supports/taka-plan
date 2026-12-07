@@ -16,7 +16,7 @@ export const about: Dictionary["about"] = {
       "Chaque rendement est réduit deux fois : d'abord de l'impôt prélevé à la source, puis de l'inflation. La question n'est pas le taux affiché, mais ce que vous gardez et ce que cela pourra encore acheter. Un placement peut verser des intérêts et perdre quand même face à l'inflation : l'application l'indique alors en rouge.",
     exampleCaption: "Avec le tableau des taux actuel :",
     rounding: "Les résultats sont arrondis à un chiffre rond proche, car une projection sur vingt ans n'est jamais exacte à l'unité près. Des fourchettes (basse, attendue, haute) sont affichées quand le rendement futur est incertain.",
-    onDevice: "Tous les calculs se font sur votre téléphone, et vos réponses y restent. Si vous connectez Gmail, vos alertes bancaires sont elles aussi lues sur ce téléphone et n'atteignent jamais notre serveur. Le serveur ne garde que le tableau des taux et les données de chaque pays.",
+    onDevice: "Tous les calculs se font sur votre téléphone. Vos réponses sont enregistrées dans votre compte Taka Plan et vous suivent sur chaque appareil où vous vous connectez. Les e-mails d'alerte de la banque sont lus sur votre téléphone ; seuls les montants et les dates sont enregistrés, jamais les e-mails.",
   },
   sources: {
     heading: "Sources et hypothèses",

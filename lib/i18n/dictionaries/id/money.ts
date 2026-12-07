@@ -37,7 +37,7 @@ export const money: Dictionary["money"] = {
 
   gmail: {
     title: "Notifikasi bank dari Gmail",
-    body: "Masuk dengan Gmail tempat bank Anda mengirim notifikasi. Uang masuk ditambahkan dan uang keluar dikurangi otomatis. Email Anda dibaca hanya di ponsel ini, hanya-baca, dan tidak pernah dikirim ke server kami.",
+    body: "Masuk dengan Gmail tempat bank Anda mengirim notifikasi. Uang masuk ditambahkan dan uang keluar dikurangi otomatis. Email Anda dibaca di ponsel ini, hanya-baca; hanya jumlah dan tanggalnya yang disimpan di akun Anda.",
     connect: "Masuk dengan Google",
     connected: "Terhubung: {email}",
     lastSync: "Terakhir dicek: {time}",

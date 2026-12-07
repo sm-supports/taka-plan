@@ -37,7 +37,7 @@ export const money: Dictionary["money"] = {
 
   gmail: {
     title: "Taarifa za benki kutoka Gmail",
-    body: "Ingia kwa Gmail ambayo benki yako hutuma taarifa zake. Pesa zinazoingia huongezwa na zinazotoka hutolewa moja kwa moja. Barua pepe zako husomwa kwenye simu hii tu, kwa kusoma pekee, na hazitumwi kamwe kwa seva yetu.",
+    body: "Ingia kwa Gmail ambayo benki yako hutuma taarifa zake. Pesa zinazoingia huongezwa na zinazotoka hutolewa moja kwa moja. Barua pepe zako husomwa kwenye simu hii, kwa kusoma pekee; ni kiasi na tarehe tu vinavyohifadhiwa kwenye akaunti yako.",
     connect: "Ingia kwa Google",
     connected: "Imeunganishwa: {email}",
     lastSync: "Iliangaliwa mwisho: {time}",

@@ -16,7 +16,7 @@ export const about: Dictionary["about"] = {
       "Kila faida inaonyeshwa ikiwa imepunguzwa mara mbili: kwanza baada ya kodi ya zuio, kisha baada ya mfumuko wa bei. Swali si kiwango kilichotangazwa; ni kile unachobaki nacho, na kile kitakachoweza bado kununua. Bidhaa inaweza kulipa riba na bado ikashindwa na mfumuko wa bei, na programu inasema hivyo kwa rangi nyekundu inapotokea.",
     exampleCaption: "Kwa jedwali la viwango la leo:",
     rounding: "Matokeo yanazungushwa hadi namba ya karibu iliyo rahisi, kwa sababu makadirio ya miaka ishirini hayawezi kuwa sahihi hadi senti ya mwisho. Viwango (chini, kinachotarajiwa, juu) vinaonyeshwa pale ambapo faida ya baadaye haina uhakika.",
-    onDevice: "Hesabu zote zinafanyika kwenye simu yako, na majibu yako yanabaki humo. Ukiunganisha Gmail, taarifa za benki yako pia husomwa kwenye simu hii na hazifiki kamwe kwenye seva yetu. Seva inahifadhi tu jedwali la viwango na data za kila nchi.",
+    onDevice: "Hesabu zote zinafanyika kwenye simu yako. Majibu yako yanahifadhiwa kwenye akaunti yako ya Taka Plan ili yakufuate kwenye kifaa chochote unachoingia. Barua pepe za taarifa za benki husomwa kwenye simu yako; ni kiasi na tarehe tu vinavyohifadhiwa, kamwe si barua pepe zenyewe.",
   },
   sources: {
     heading: "Vyanzo na makisio",

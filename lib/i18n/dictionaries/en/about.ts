@@ -18,7 +18,7 @@ export const about = {
       "Every return is shown twice trimmed: first after the tax deducted at source, then after inflation. The headline rate is not the question; what you keep, and what it will still buy, is. An instrument can pay interest and still lose to inflation, and the app says so in red when it does.",
     exampleCaption: "With today's rates table:",
     rounding: "Results are rounded to a nearby round figure because a twenty-year projection is never exact to the last coin. Ranges (low, expected, high) are shown where the future return is uncertain.",
-    onDevice: "All maths runs on your phone, and your answers stay there. If you connect Gmail, your bank alerts are read on this phone too and never reach our server. The server only keeps the rates table and each country's figures.",
+    onDevice: "All maths runs on your phone. Your answers are saved to your Taka Plan account so they follow you to any device you sign in on. Bank alert emails are read on your phone; only the amounts and dates are saved, never the emails.",
   },
   sources: {
     heading: "Sources and assumptions",

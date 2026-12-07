@@ -167,7 +167,7 @@ test.describe("your money", () => {
 
   test("the privacy page explains Gmail access", async ({ page }) => {
     await open(page, "/en/privacy");
-    await expect(page.getByRole("heading", { name: "Gmail sign-in" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Gmail access" })).toBeVisible();
     await expect(page.getByText(/Limited Use requirements/)).toBeVisible();
   });
 });

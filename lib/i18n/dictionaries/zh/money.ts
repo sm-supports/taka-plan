@@ -37,7 +37,7 @@ export const money: Dictionary["money"] = {
 
   gmail: {
     title: "来自 Gmail 的银行提醒",
-    body: "请登录接收银行提醒的 Gmail 账户。入账会自动加上，扣款会自动减去。您的邮件只在这部手机上以只读方式读取，绝不会发送到我们的服务器。",
+    body: "请登录接收银行提醒的 Gmail 账户。入账会自动加上，扣款会自动减去。您的邮件在这部手机上以只读方式读取；只有金额和日期会保存到您的账号。",
     connect: "使用 Google 登录",
     connected: "已连接：{email}",
     lastSync: "上次检查：{time}",

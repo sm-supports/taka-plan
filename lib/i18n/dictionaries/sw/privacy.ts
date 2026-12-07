@@ -4,25 +4,25 @@ import type { Dictionary } from "../../types";
 export const privacy: Dictionary["privacy"] = {
   title: "Faragha",
   updated: "Ilisasishwa mwisho: Desemba 2026",
-  intro: "Taka Plan ni bure na haina akaunti za watumiaji. Ukurasa huu unaeleza kinachobaki kwenye simu yako, kinachofika kwenye seva yetu, na jinsi kuingia kwa Gmail kunavyofanya kazi.",
+  intro: "Taka Plan ni bure. Unaingia kwa akaunti yako ya Google. Ukurasa huu unaeleza kinachohifadhiwa kwenye akaunti yako, ruhusa ya Gmail inatumika kwa nini, na jinsi ya kufuta kila kitu.",
 
   device: {
-    heading: "Kinachobaki kwenye simu yako",
-    body: "Majibu yako, mpango wako, salio lako, miamala yako na bajeti yako ya matumizi huhifadhiwa kwenye kivinjari hiki, kwenye kifaa hiki tu. Ukifuta data ya tovuti kwenye kivinjari, vitafutika. Hatuwezi kuviona wala kuvirejesha.",
+    heading: "Kinachohifadhiwa, na wapi",
+    body: "Majibu yako, mpango wako, salio lako, miamala yako na bajeti yako ya matumizi vinahifadhiwa kwenye kivinjari hiki na kwenye akaunti yako ya Taka Plan, ili vionekane kwenye kila kifaa unachoingia. Akaunti yako inahifadhiwa kwenye seva yetu (Cloudflare), ikiunganishwa na jina, anwani ya barua pepe na picha ya akaunti yako ya Google.",
   },
 
   server: {
-    heading: "Kinachofika kwenye seva yetu",
-    body: "Seva yetu hutuma tu programu, jedwali la viwango na data za kila nchi. Haihifadhi kumbukumbu yoyote ya majibu yako, pesa zako au barua pepe zako.",
+    heading: "Nani anaweza kuiona",
+    body: "Wewe tu, ukiwa umeingia kwa akaunti yako ya Google. Hatuuzi data zako, hatuonyeshi matangazo wala hatuzishiriki na mtu yeyote. Ukitoka, data zako zinaondolewa kwenye kifaa hicho; zinabaki kwenye akaunti yako hadi uifute akaunti.",
   },
 
   gmail: {
-    heading: "Kuingia kwa Gmail",
-    body: "Ukichagua “Ingia kwa Google”, Google itakuomba uruhusu Taka Plan isome barua pepe zako (kwa kusoma pekee). Kisha simu yako inaiomba Gmail moja kwa moja barua pepe za taarifa za benki, inasoma kiasi, tarehe na kama pesa iliingia au ilitoka, na kuiongeza kwenye miamala yako kwenye kifaa hiki. Barua pepe zenyewe hazihifadhiwi, na hakuna kinachotumwa kwa seva yetu wala kwa mtu mwingine.",
+    heading: "Ruhusa ya Gmail",
+    body: "Unapoingia, Google pia itakuomba uruhusu Taka Plan isome barua pepe zako (kwa kusoma pekee). Unaweza kuondoa alama hiyo. Ukiruhusu, simu yako inaiomba Gmail moja kwa moja barua pepe za taarifa za benki na kusoma kiasi, tarehe na kama ni pesa zilizoingia au zilizotoka. Ni maelezo hayo tu ya muamala yanayoongezwa kwenye akaunti yako. Barua pepe zenyewe hazifiki kamwe kwenye seva yetu na hazihifadhiwi.",
     token: "Ufunguo wa kuingia wa Google unakaa kwenye kumbukumbu ya simu yako tu wakati programu iko wazi, na hudumu takriban saa moja. Hatuoni kamwe nenosiri lako la Google.",
     limitedUse:
       "Matumizi na uhamishaji wa Taka Plan wa taarifa zinazopokelewa kutoka Google APIs yanazingatia Sera ya Data ya Watumiaji ya Huduma za Google API (Google API Services User Data Policy), ikiwa ni pamoja na masharti ya Matumizi Yenye Kikomo (Limited Use). Hatutumii data yako ya Gmail kwa matangazo, hatuiuzi, na hakuna mtu anayeisoma.",
-    revoke: "Unaweza kutenganisha wakati wowote kwa “Tenganisha Gmail”, au kuondoa ruhusa ya Taka Plan kwenye Akaunti yako ya Google, chini ya Usalama, Programu za wahusika wengine zenye ufikiaji wa akaunti.",
+    revoke: "Unaweza kutenganisha Gmail wakati wowote kwa “Tenganisha Gmail”, au kuondoa ruhusa ya Taka Plan kwenye Akaunti yako ya Google, chini ya Usalama, Programu za wahusika wengine zenye ufikiaji wa akaunti. “Futa akaunti” chini ya ukurasa wowote inafuta akaunti yako na kila kitu kilichohifadhiwa ndani yake.",
   },
 
   contact: {

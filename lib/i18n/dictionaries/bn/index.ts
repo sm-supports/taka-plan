@@ -4,6 +4,7 @@ import { about } from "./about";
 import { budget } from "./budget";
 import { money } from "./money";
 import { privacy } from "./privacy";
+import { account } from "./account";
 import { admin } from "./admin";
 import { common } from "./common";
 import { errors } from "./errors";
@@ -20,4 +21,4 @@ import { plan } from "./plan";
 import { terms } from "./terms";
 
 /** Bangla dictionary. Typed against the English shape, so a missing or extra key fails typecheck. */
-export const bn: Dictionary = { common, onboarding, plan, m1, m2, m3, m4, m5, m6, m7, explain, terms, admin, errors, about, money, budget, privacy };
+export const bn: Dictionary = { common, onboarding, plan, m1, m2, m3, m4, m5, m6, m7, explain, terms, admin, errors, about, money, budget, privacy, account };
