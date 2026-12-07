@@ -14,7 +14,7 @@ export const onboardingEntry: Pick<Dictionary["onboarding"], "country" | "langua
     currency: "货币：{code}",
     current: "当前选择",
     changeLater: "您随时可以更改国家和语言。",
-    intro: "五个简单问题，然后就是您的每月储蓄计划。无需注册账户。",
+    intro: "五个简单问题，然后就是您的每月储蓄计划。",
     disclaimer: "仅为教育用途的估算，不构成理财、税务或法律建议。",
     region: {
       south_asia: "南亚",
@@ -56,7 +56,7 @@ export const onboarding: Dictionary["onboarding"] = {
   },
 
   progress: "第 {n} 题，共 5 题",
-  intro: "五个简单问题，然后就是您的计划。无需注册账户。",
+  intro: "五个简单问题，然后就是您的计划。",
 
   step: {
     1: {

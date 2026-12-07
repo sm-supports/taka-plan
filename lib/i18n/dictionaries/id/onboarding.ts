@@ -14,7 +14,7 @@ export const onboardingEntry: Pick<Dictionary["onboarding"], "country" | "langua
     currency: "Mata uang: {code}",
     current: "Pilihan saat ini",
     changeLater: "Anda bisa mengganti negara dan bahasa kapan saja.",
-    intro: "Lima pertanyaan singkat, lalu rencana tabungan bulanan Anda. Tanpa perlu akun.",
+    intro: "Lima pertanyaan singkat, lalu rencana tabungan bulanan Anda.",
     disclaimer: "Perkiraan untuk edukasi saja; bukan nasihat keuangan, pajak, atau hukum.",
     region: {
       south_asia: "Asia Selatan",
@@ -56,7 +56,7 @@ export const onboarding: Dictionary["onboarding"] = {
   },
 
   progress: "Pertanyaan {n} dari 5",
-  intro: "Lima pertanyaan singkat, lalu rencana Anda. Tanpa perlu akun.",
+  intro: "Lima pertanyaan singkat, lalu rencana Anda.",
 
   step: {
     1: {

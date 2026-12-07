@@ -14,7 +14,7 @@ export const onboardingEntry: Pick<Dictionary["onboarding"], "country" | "langua
     currency: "Sarafu: {code}",
     current: "Chaguo la sasa",
     changeLater: "Unaweza kubadilisha nchi na lugha wakati wowote.",
-    intro: "Maswali matano mafupi, kisha mpango wako wa akiba wa kila mwezi. Hakuna akaunti inayohitajika.",
+    intro: "Maswali matano mafupi, kisha mpango wako wa akiba wa kila mwezi.",
     disclaimer: "Makadirio kwa ajili ya kujifunza tu; si ushauri wa kifedha, wa kodi wala wa kisheria.",
     region: {
       south_asia: "Asia Kusini",
@@ -56,7 +56,7 @@ export const onboarding: Dictionary["onboarding"] = {
   },
 
   progress: "Swali {n} kati ya 5",
-  intro: "Maswali matano mafupi, kisha mpango wako. Hakuna akaunti inayohitajika.",
+  intro: "Maswali matano mafupi, kisha mpango wako.",
 
   step: {
     1: {

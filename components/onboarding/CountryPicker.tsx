@@ -37,6 +37,25 @@ function Bi({ pick, bilingual, sep = " / " }: { pick: (c: Copy) => string; bilin
   );
 }
 
+/**
+ * What the app is, on the very first screen, with links to About and the privacy policy: Google's
+ * OAuth verification checks that the home page says what the app does and links its privacy policy.
+ */
+const HOME = {
+  en: {
+    about:
+      "A free planner for your emergency fund, insurance, debts, savings goals and retirement, plus a daily spending limit and a balance kept up to date from your bank's alert emails in Gmail.",
+    aboutLink: "About Money Plan",
+    privacyLink: "Privacy policy",
+  },
+  bn: {
+    about:
+      "জরুরি তহবিল, বিমা, ঋণ, সঞ্চয়ের লক্ষ্য আর অবসরের জন্য একটি ফ্রি পরিকল্পনাকারী। সাথে আছে দৈনিক খরচের সীমা, আর Gmail-এ আসা ব্যাংকের অ্যালার্ট ইমেইল থেকে হালনাগাদ ব্যালান্স।",
+    aboutLink: "মানি প্ল্যান সম্পর্কে",
+    privacyLink: "গোপনীয়তা নীতি",
+  },
+} as const;
+
 export function Logo({ className = "mx-auto h-14 w-14" }: { className?: string }) {
   return (
     <svg className={`${className} text-brand-600`} viewBox="0 0 28 28" fill="none" aria-hidden="true">
@@ -102,6 +121,16 @@ export function CountryPicker({ list, suggested, current, bilingual, busy, onPic
       <div className="text-center">
         <Logo />
         <p className="mt-3 text-2xl font-bold text-brand-700">Money Plan</p>
+        <p className="mt-2 text-sm text-text-muted" data-testid="home-about">
+          {bilingual && (
+            <span lang="bn" className="block">
+              {HOME.bn.about}
+            </span>
+          )}
+          <span lang="en" className={bilingual ? "mt-1 block" : undefined}>
+            {HOME.en.about}
+          </span>
+        </p>
         <h1 className="mt-4 text-xl font-semibold text-text">
           {bilingual ? (
             <>
@@ -202,6 +231,18 @@ export function CountryPicker({ list, suggested, current, bilingual, busy, onPic
       <p className="mt-3 text-center text-xs leading-relaxed text-text-faint">
         <Bi pick={(c) => c.disclaimer} bilingual={bilingual} sep=" " />
       </p>
+      <nav className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+        {(bilingual ? (["bn", "en"] as const) : (["en"] as const)).map((l) => (
+          <span key={l} lang={l} className="flex gap-x-5">
+            <a href={`/${l}/about`} className="font-medium text-brand-700 underline">
+              {HOME[l].aboutLink}
+            </a>
+            <a href={`/${l}/privacy`} className="font-medium text-brand-700 underline">
+              {HOME[l].privacyLink}
+            </a>
+          </span>
+        ))}
+      </nav>
     </main>
   );
 }

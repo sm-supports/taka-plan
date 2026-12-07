@@ -15,7 +15,7 @@ export const onboardingEntry = {
     currency: "Currency: {code}",
     current: "Current choice",
     changeLater: "You can change your country and language any time.",
-    intro: "Five quick questions, then your monthly savings plan. No account needed.",
+    intro: "Five quick questions, then your monthly savings plan.",
     disclaimer: "Estimates for education only; not financial, tax or legal advice.",
     region: {
       south_asia: "South Asia",
@@ -57,7 +57,7 @@ export const onboarding = {
   },
 
   progress: "Question {n} of 5",
-  intro: "Five quick questions, then your plan. No account needed.",
+  intro: "Five quick questions, then your plan.",
 
   step: {
     1: {

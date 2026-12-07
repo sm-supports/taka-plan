@@ -14,7 +14,7 @@ export const onboardingEntry: Pick<Dictionary["onboarding"], "country" | "langua
     currency: "Monnaie : {code}",
     current: "Choix actuel",
     changeLater: "Vous pouvez changer de pays et de langue à tout moment.",
-    intro: "Cinq questions rapides, puis votre plan d'épargne mensuel. Aucun compte nécessaire.",
+    intro: "Cinq questions rapides, puis votre plan d'épargne mensuel.",
     disclaimer: "Estimations à but éducatif uniquement ; ni conseil financier, fiscal ou juridique.",
     region: {
       south_asia: "Asie du Sud",
@@ -56,7 +56,7 @@ export const onboarding: Dictionary["onboarding"] = {
   },
 
   progress: "Question {n} sur 5",
-  intro: "Cinq questions rapides, puis votre plan. Aucun compte nécessaire.",
+  intro: "Cinq questions rapides, puis votre plan.",
 
   step: {
     1: {
