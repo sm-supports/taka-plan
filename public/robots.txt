@@ -1,0 +1,7 @@
+# App screens under /{locale}/ are not blocked here on purpose: they carry <meta name="robots"
+# content="noindex, follow">, which search engines can only see if they may crawl the page.
+User-agent: *
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://moneyplan.tech/sitemap.xml

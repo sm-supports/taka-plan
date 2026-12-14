@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 import { Card } from "@/components/ui/Card";
 import { isLocale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/server";
+import { publicPageMetadata } from "@/lib/i18n/seo";
 
 type Params = { params: Promise<{ locale: string }> };
 
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return { title: `${dict.privacy.title} · Money Plan` };
+  return { title: `${dict.privacy.title} · Money Plan`, ...publicPageMetadata(locale, "privacy") };
 }
 
 export default async function PrivacyPage({ params }: Params) {

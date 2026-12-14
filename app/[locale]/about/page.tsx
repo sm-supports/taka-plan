@@ -12,6 +12,7 @@ import { RATES_SEED, assertSnapshot, formatNumber, formatPercent, type Digits } 
 import { Card } from "@/components/ui/Card";
 import { isLocale, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/server";
+import { publicPageMetadata } from "@/lib/i18n/seo";
 import { interpolate, translate } from "@/lib/i18n/translate";
 import { ReturnsExample, SourcesList } from "./AboutRates";
 
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return { title: `${dict.about.title} · Money Plan` };
+  return { title: `${dict.about.title} · Money Plan`, ...publicPageMetadata(locale, "about") };
 }
 
 export default async function AboutPage({ params }: Params) {

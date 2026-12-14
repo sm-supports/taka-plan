@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Public pages only (app screens are noindex). test/sitemap.test.ts keeps the locales in step with lib/i18n/config.ts. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://moneyplan.tech/</loc></url>
+  <url>
+    <loc>https://moneyplan.tech/bn/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/hi/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/ur/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/ar/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/es/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/pt/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/id/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/zh/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/ru/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/sw/about</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/about"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/about"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/about"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/about"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/about"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/about"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/about"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/about"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/about"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/bn/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/hi/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/ur/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/ar/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/fr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/pt/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/id/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/zh/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/ru/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://moneyplan.tech/sw/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="bn-BD" href="https://moneyplan.tech/bn/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moneyplan.tech/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://moneyplan.tech/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ur-PK" href="https://moneyplan.tech/ur/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moneyplan.tech/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://moneyplan.tech/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://moneyplan.tech/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://moneyplan.tech/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id-ID" href="https://moneyplan.tech/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://moneyplan.tech/zh/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://moneyplan.tech/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://moneyplan.tech/sw/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://moneyplan.tech/en/privacy"/>
+  </url>
+</urlset>
